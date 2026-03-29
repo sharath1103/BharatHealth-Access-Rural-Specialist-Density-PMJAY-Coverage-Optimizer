@@ -1,0 +1,532 @@
+Facility_ID,Facility_Name,Facility_Type,Level,Specialty,Pincode,Is_PMJAY_Empanelled,Total_Beds,District_Name,Latitude,Longitude,Area_Type
+MH00001,Seva Hospital,NGO,Secondary,Oncology,400005,True,312,Mumbai,18.927,72.821,Urban
+MH00002,Metro Hospital,Public,Primary,Oncology,440002,True,376,Nagpur,21.15,79.09,Urban
+MH00003,Metro Clinic,Private,Tertiary,General Medicine,400001,True,367,Mumbai,18.9388,72.8354,Urban
+MH00004,Metro PHC,Private,Primary,Cardiology,411001,False,59,Pune,18.5204,73.8567,Urban
+MH00006,Shree Health Institute,Private,Tertiary,Cardiology,400003,True,405,Mumbai,18.959,72.83,Urban
+MH00013,Arogya Clinic,NGO,Secondary,General Medicine,400002,True,331,Mumbai,18.9476,72.8331,Urban
+MH00014,LifeLine Medical Center,NGO,Primary,General Medicine,422002,False,293,Nashik,20.0,73.78,Urban
+MH00015,City Care Hospital,NGO,Tertiary,Oncology,443001,False,90,Buldhana,20.53,76.18,Rural
+MH00016,Sunrise Hospital,NGO,Tertiary,General Medicine,440002,True,455,Nagpur,21.15,79.09,Urban
+MH00020,Sunrise Health Institute,Public,Secondary,Pediatrics,422002,True,485,Nashik,20.0,73.78,Urban
+MH00023,Seva Hospital,Public,Primary,Pediatrics,443001,True,152,Buldhana,20.53,76.18,Rural
+MH00029,Metro Medical Center,Private,Primary,General Medicine,441002,True,209,Nagpur Rural,21.31,79.21,Rural
+MH00032,City Care Health Institute,Private,Tertiary,General Medicine,444002,True,445,Akola,20.71,77.015,Rural
+MH00034,City Care Health Institute,Public,Secondary,Oncology,422001,False,114,Nashik,19.9975,73.7898,Urban
+MH00037,Shree Clinic,Private,Primary,General Medicine,443002,False,436,Buldhana,20.54,76.19,Rural
+MH00040,Jan Kalyan Clinic,NGO,Tertiary,General Medicine,444002,True,57,Akola,20.71,77.015,Rural
+MH00041,Metro PHC,Public,Primary,Oncology,400005,False,92,Mumbai,18.927,72.821,Urban
+MH00042,Sunrise Health Institute,NGO,Secondary,Cardiology,400004,True,289,Mumbai,18.955,72.82,Urban
+MH00043,City Care PHC,NGO,Tertiary,Cardiology,400005,False,470,Mumbai,18.927,72.821,Urban
+MH00044,City Care PHC,Public,Tertiary,Pediatrics,400004,False,327,Mumbai,18.955,72.82,Urban
+MH00045,LifeLine Clinic,Public,Primary,General Medicine,441001,False,410,Nagpur Rural,21.3,79.2,Rural
+MH00048,Jan Kalyan PHC,Public,Secondary,Pediatrics,440002,False,490,Nagpur,21.15,79.09,Urban
+MH00050,Jan Kalyan Medical Center,NGO,Tertiary,Cardiology,422001,True,372,Nashik,19.9975,73.7898,Urban
+MH00053,Metro PHC,NGO,Primary,Oncology,411003,True,325,Pune,18.53,73.86,Urban
+MH00058,Metro Clinic,Public,Tertiary,General Medicine,400004,True,100,Mumbai,18.955,72.82,Urban
+MH00063,Seva Clinic,Public,Primary,Oncology,400005,True,222,Mumbai,18.927,72.821,Urban
+MH00065,City Care Health Institute,Private,Secondary,Pediatrics,411002,False,446,Pune,18.525,73.85,Urban
+MH00066,Metro Health Institute,NGO,Tertiary,General Medicine,422002,False,122,Nashik,20.0,73.78,Urban
+MH00067,Shree Medical Center,Private,Primary,Oncology,411003,False,480,Pune,18.53,73.86,Urban
+MH00069,Metro Clinic,Private,Primary,Pediatrics,411003,False,177,Pune,18.53,73.86,Urban
+MH00070,Jan Kalyan Medical Center,Private,Secondary,Pediatrics,400003,True,497,Mumbai,18.959,72.83,Urban
+MH00071,Jan Kalyan Clinic,NGO,Primary,General Medicine,441002,True,112,Nagpur Rural,21.31,79.21,Rural
+MH00072,City Care Health Institute,Public,Primary,Oncology,400004,True,248,Mumbai,18.955,72.82,Urban
+MH00073,Shree PHC,Public,Tertiary,General Medicine,400004,True,169,Mumbai,18.955,72.82,Urban
+MH00074,Seva Health Institute,Public,Secondary,Pediatrics,411003,True,48,Pune,18.53,73.86,Urban
+MH00076,Metro PHC,Public,Tertiary,General Medicine,400001,False,64,Mumbai,18.9388,72.8354,Urban
+MH00078,Sunrise Medical Center,Private,Tertiary,General Medicine,411001,True,152,Pune,18.5204,73.8567,Urban
+MH00079,Sunrise Clinic,Private,Tertiary,Pediatrics,411003,False,445,Pune,18.53,73.86,Urban
+MH00084,Shree PHC,Public,Primary,Oncology,443001,True,108,Buldhana,20.53,76.18,Rural
+MH00085,Arogya Medical Center,Private,Tertiary,Oncology,440002,True,436,Nagpur,21.15,79.09,Urban
+MH00086,Arogya PHC,Public,Secondary,Oncology,400001,True,150,Mumbai,18.9388,72.8354,Urban
+MH00087,City Care Hospital,NGO,Secondary,Oncology,400005,False,62,Mumbai,18.927,72.821,Urban
+MH00088,City Care Health Institute,Private,Secondary,Cardiology,411001,True,139,Pune,18.5204,73.8567,Urban
+MH00089,Sunrise Hospital,Public,Secondary,Oncology,422001,True,87,Nashik,19.9975,73.7898,Urban
+MH00092,City Care Health Institute,NGO,Primary,General Medicine,442002,False,348,Wardha,20.75,78.61,Rural
+MH00099,City Care PHC,NGO,Primary,General Medicine,442001,False,479,Wardha,20.7453,78.6022,Rural
+MH00100,Shree Clinic,NGO,Secondary,General Medicine,440001,False,188,Nagpur,21.1458,79.0882,Urban
+MH00103,City Care Health Institute,Private,Secondary,Pediatrics,440002,False,330,Nagpur,21.15,79.09,Urban
+MH00106,Arogya Hospital,Private,Primary,Pediatrics,400005,False,270,Mumbai,18.927,72.821,Urban
+MH00108,LifeLine Hospital,Private,Secondary,Pediatrics,440002,True,154,Nagpur,21.15,79.09,Urban
+MH00109,Shree Health Institute,NGO,Tertiary,Pediatrics,400005,False,186,Mumbai,18.927,72.821,Urban
+MH00110,Jan Kalyan Health Institute,NGO,Secondary,General Medicine,411001,True,302,Pune,18.5204,73.8567,Urban
+MH00111,Metro Clinic,Private,Primary,Oncology,440001,False,207,Nagpur,21.1458,79.0882,Urban
+MH00112,LifeLine Medical Center,Public,Primary,Pediatrics,422001,True,457,Nashik,19.9975,73.7898,Urban
+MH00113,Sunrise Hospital,NGO,Secondary,Pediatrics,400005,True,48,Mumbai,18.927,72.821,Urban
+MH00115,Metro PHC,NGO,Tertiary,General Medicine,444001,True,326,Akola,20.705,77.008,Rural
+MH00117,Seva Medical Center,Public,Tertiary,Cardiology,400001,True,160,Mumbai,18.9388,72.8354,Urban
+MH00122,Shree Clinic,Private,Secondary,Oncology,411003,False,368,Pune,18.53,73.86,Urban
+MH00123,Shree Hospital,NGO,Secondary,General Medicine,422001,True,476,Nashik,19.9975,73.7898,Urban
+MH00126,LifeLine Hospital,Private,Secondary,General Medicine,442001,False,281,Wardha,20.7453,78.6022,Rural
+MH00129,Jan Kalyan Hospital,Private,Primary,Pediatrics,400004,False,309,Mumbai,18.955,72.82,Urban
+MH00130,Metro PHC,Public,Tertiary,Oncology,400001,False,478,Mumbai,18.9388,72.8354,Urban
+MH00135,Sunrise Medical Center,Public,Secondary,Oncology,411002,False,41,Pune,18.525,73.85,Urban
+MH00141,Sunrise PHC,NGO,Tertiary,Cardiology,440002,True,382,Nagpur,21.15,79.09,Urban
+MH00142,Shree Medical Center,NGO,Primary,General Medicine,440001,False,361,Nagpur,21.1458,79.0882,Urban
+MH00143,Seva Medical Center,NGO,Secondary,Pediatrics,400003,True,43,Mumbai,18.959,72.83,Urban
+MH00144,LifeLine PHC,NGO,Tertiary,Pediatrics,411001,False,242,Pune,18.5204,73.8567,Urban
+MH00147,Metro PHC,NGO,Secondary,Oncology,400005,False,44,Mumbai,18.927,72.821,Urban
+MH00148,Seva Hospital,Public,Secondary,General Medicine,411002,True,310,Pune,18.525,73.85,Urban
+MH00150,Shree PHC,Public,Tertiary,Oncology,400005,True,443,Mumbai,18.927,72.821,Urban
+MH00155,Shree PHC,NGO,Tertiary,Cardiology,400002,True,355,Mumbai,18.9476,72.8331,Urban
+MH00156,Seva PHC,Private,Tertiary,Pediatrics,422002,False,120,Nashik,20.0,73.78,Urban
+MH00157,Seva PHC,Private,Primary,Pediatrics,422001,False,33,Nashik,19.9975,73.7898,Urban
+MH00161,City Care Medical Center,Public,Secondary,Pediatrics,422001,False,158,Nashik,19.9975,73.7898,Urban
+MH00162,Seva Medical Center,Public,Secondary,Pediatrics,422002,False,55,Nashik,20.0,73.78,Urban
+MH00163,Metro Hospital,Public,Secondary,Cardiology,440002,False,391,Nagpur,21.15,79.09,Urban
+MH00169,Shree Hospital,NGO,Primary,Pediatrics,440002,True,240,Nagpur,21.15,79.09,Urban
+MH00170,Arogya PHC,NGO,Secondary,Pediatrics,400002,False,375,Mumbai,18.9476,72.8331,Urban
+MH00175,Seva PHC,NGO,Secondary,General Medicine,411001,True,340,Pune,18.5204,73.8567,Urban
+MH00178,City Care PHC,NGO,Primary,Cardiology,400005,True,379,Mumbai,18.927,72.821,Urban
+MH00180,Sunrise Clinic,NGO,Primary,General Medicine,440001,True,198,Nagpur,21.1458,79.0882,Urban
+MH00182,LifeLine PHC,Public,Tertiary,Oncology,411002,True,374,Pune,18.525,73.85,Urban
+MH00183,Seva PHC,Public,Primary,Cardiology,440002,False,56,Nagpur,21.15,79.09,Urban
+MH00184,Arogya Medical Center,Private,Primary,Oncology,411003,True,207,Pune,18.53,73.86,Urban
+MH00185,Seva PHC,Public,Primary,General Medicine,400004,False,415,Mumbai,18.955,72.82,Urban
+MH00186,LifeLine Clinic,Public,Secondary,General Medicine,444001,True,398,Akola,20.705,77.008,Rural
+MH00187,Sunrise Medical Center,NGO,Primary,General Medicine,441001,True,290,Nagpur Rural,21.3,79.2,Rural
+MH00188,Metro Hospital,Private,Primary,Cardiology,400002,False,42,Mumbai,18.9476,72.8331,Urban
+MH00189,Seva Medical Center,NGO,Tertiary,Oncology,440002,True,159,Nagpur,21.15,79.09,Urban
+MH00191,Jan Kalyan Hospital,NGO,Tertiary,Oncology,440002,False,457,Nagpur,21.15,79.09,Urban
+MH00193,Seva PHC,Public,Tertiary,General Medicine,400004,False,78,Mumbai,18.955,72.82,Urban
+MH00194,City Care PHC,NGO,Secondary,General Medicine,442001,False,366,Wardha,20.7453,78.6022,Rural
+MH00197,Arogya PHC,Private,Primary,General Medicine,443001,False,233,Buldhana,20.53,76.18,Rural
+MH00198,Metro Medical Center,Private,Secondary,General Medicine,444001,False,483,Akola,20.705,77.008,Rural
+MH00199,Shree Hospital,NGO,Secondary,General Medicine,422002,True,289,Nashik,20.0,73.78,Urban
+MH00201,Sunrise PHC,Private,Primary,General Medicine,443002,False,150,Buldhana,20.54,76.19,Rural
+MH00202,City Care Hospital,NGO,Tertiary,General Medicine,440002,True,497,Nagpur,21.15,79.09,Urban
+MH00203,City Care Clinic,NGO,Tertiary,Oncology,441002,True,408,Nagpur Rural,21.31,79.21,Rural
+MH00204,Jan Kalyan PHC,Private,Tertiary,Oncology,400005,False,200,Mumbai,18.927,72.821,Urban
+MH00205,Sunrise Hospital,NGO,Primary,Pediatrics,411003,False,137,Pune,18.53,73.86,Urban
+MH00206,Seva Hospital,NGO,Primary,General Medicine,411003,True,144,Pune,18.53,73.86,Urban
+MH00207,Shree Medical Center,Public,Tertiary,Cardiology,440001,True,446,Nagpur,21.1458,79.0882,Urban
+MH00208,Seva Medical Center,Public,Tertiary,General Medicine,400003,False,351,Mumbai,18.959,72.83,Urban
+MH00213,Jan Kalyan Hospital,Private,Secondary,Cardiology,411002,True,403,Pune,18.525,73.85,Urban
+MH00214,LifeLine Medical Center,NGO,Primary,General Medicine,444002,True,92,Akola,20.71,77.015,Rural
+MH00218,Arogya Health Institute,Private,Tertiary,General Medicine,440001,False,338,Nagpur,21.1458,79.0882,Urban
+MH00220,Sunrise Medical Center,Private,Secondary,Cardiology,422002,False,385,Nashik,20.0,73.78,Urban
+MH00221,Jan Kalyan Medical Center,Public,Secondary,Pediatrics,400004,False,72,Mumbai,18.955,72.82,Urban
+MH00224,Shree Medical Center,Public,Primary,General Medicine,444002,True,120,Akola,20.71,77.015,Rural
+MH00226,City Care Hospital,Private,Primary,General Medicine,443002,False,33,Buldhana,20.54,76.19,Rural
+MH00228,Sunrise Health Institute,Private,Tertiary,Cardiology,400004,True,211,Mumbai,18.955,72.82,Urban
+MH00229,Jan Kalyan PHC,NGO,Secondary,General Medicine,442002,False,266,Wardha,20.75,78.61,Rural
+MH00230,City Care Hospital,Public,Primary,General Medicine,444001,True,320,Akola,20.705,77.008,Rural
+MH00231,LifeLine PHC,NGO,Secondary,Oncology,422002,False,313,Nashik,20.0,73.78,Urban
+MH00232,Jan Kalyan Health Institute,NGO,Tertiary,Pediatrics,422001,True,198,Nashik,19.9975,73.7898,Urban
+MH00235,Arogya Hospital,NGO,Tertiary,Pediatrics,400001,False,87,Mumbai,18.9388,72.8354,Urban
+MH00236,Metro Clinic,Private,Tertiary,General Medicine,444001,True,371,Akola,20.705,77.008,Rural
+MH00237,LifeLine Health Institute,Public,Tertiary,Oncology,440001,False,499,Nagpur,21.1458,79.0882,Urban
+MH00240,Shree Clinic,NGO,Tertiary,Pediatrics,440001,False,157,Nagpur,21.1458,79.0882,Urban
+MH00241,Seva Health Institute,NGO,Tertiary,General Medicine,411003,True,158,Pune,18.53,73.86,Urban
+MH00243,Arogya Health Institute,Private,Tertiary,Cardiology,400005,True,134,Mumbai,18.927,72.821,Urban
+MH00244,City Care Health Institute,Public,Tertiary,Pediatrics,400004,False,61,Mumbai,18.955,72.82,Urban
+MH00245,LifeLine Hospital,NGO,Primary,Pediatrics,440001,True,397,Nagpur,21.1458,79.0882,Urban
+MH00246,Shree PHC,Private,Tertiary,Oncology,400003,True,283,Mumbai,18.959,72.83,Urban
+MH00247,City Care Clinic,Private,Primary,General Medicine,441002,False,413,Nagpur Rural,21.31,79.21,Rural
+MH00248,Sunrise Clinic,NGO,Secondary,General Medicine,441001,True,485,Nagpur Rural,21.3,79.2,Rural
+MH00249,Jan Kalyan PHC,Private,Tertiary,General Medicine,440001,True,445,Nagpur,21.1458,79.0882,Urban
+MH00251,Jan Kalyan PHC,NGO,Tertiary,General Medicine,442001,False,433,Wardha,20.7453,78.6022,Rural
+MH00252,Metro Health Institute,Private,Primary,Cardiology,400004,True,254,Mumbai,18.955,72.82,Urban
+MH00254,City Care PHC,NGO,Secondary,Oncology,400002,False,167,Mumbai,18.9476,72.8331,Urban
+MH00256,Arogya Clinic,Public,Secondary,Pediatrics,422002,False,397,Nashik,20.0,73.78,Urban
+MH00259,Sunrise Hospital,NGO,Primary,Pediatrics,444001,False,424,Akola,20.705,77.008,Rural
+MH00260,City Care Medical Center,Public,Tertiary,Cardiology,422001,False,354,Nashik,19.9975,73.7898,Urban
+MH00261,Shree Hospital,Private,Secondary,General Medicine,442002,True,226,Wardha,20.75,78.61,Rural
+MH00268,Arogya Hospital,Public,Tertiary,Oncology,422002,True,135,Nashik,20.0,73.78,Urban
+MH00269,City Care Medical Center,Private,Primary,Cardiology,400002,False,129,Mumbai,18.9476,72.8331,Urban
+MH00271,Arogya Medical Center,Private,Secondary,General Medicine,422001,True,330,Nashik,19.9975,73.7898,Urban
+MH00276,Arogya Hospital,Private,Secondary,Cardiology,422002,True,106,Nashik,20.0,73.78,Urban
+MH00277,Arogya Medical Center,Public,Secondary,Cardiology,400001,True,389,Mumbai,18.9388,72.8354,Urban
+MH00279,Jan Kalyan PHC,Private,Secondary,Pediatrics,411002,False,272,Pune,18.525,73.85,Urban
+MH00280,Sunrise Medical Center,Public,Tertiary,General Medicine,411001,False,170,Pune,18.5204,73.8567,Urban
+MH00281,Metro Hospital,NGO,Primary,General Medicine,441001,False,161,Nagpur Rural,21.3,79.2,Rural
+MH00283,Sunrise Medical Center,Private,Primary,General Medicine,443002,False,104,Buldhana,20.54,76.19,Rural
+MH00284,City Care Health Institute,Public,Primary,General Medicine,441002,False,80,Nagpur Rural,21.31,79.21,Rural
+MH00285,Arogya Hospital,NGO,Primary,Pediatrics,440002,True,326,Nagpur,21.15,79.09,Urban
+MH00288,LifeLine Clinic,Public,Tertiary,Pediatrics,411002,False,50,Pune,18.525,73.85,Urban
+MH00290,City Care Hospital,Private,Secondary,Cardiology,440001,True,369,Nagpur,21.1458,79.0882,Urban
+MH00291,LifeLine Hospital,Private,Secondary,Oncology,411001,True,468,Pune,18.5204,73.8567,Urban
+MH00292,City Care Clinic,Public,Tertiary,General Medicine,444001,True,360,Akola,20.705,77.008,Rural
+MH00293,Shree Health Institute,NGO,Tertiary,Cardiology,411001,True,310,Pune,18.5204,73.8567,Urban
+MH00296,Seva Medical Center,Public,Primary,General Medicine,422002,False,406,Nashik,20.0,73.78,Urban
+MH00298,Metro Medical Center,Public,Tertiary,Cardiology,411003,False,418,Pune,18.53,73.86,Urban
+MH00302,Seva PHC,NGO,Primary,General Medicine,411001,True,159,Pune,18.5204,73.8567,Urban
+MH00304,Metro Clinic,Public,Secondary,Cardiology,440001,True,232,Nagpur,21.1458,79.0882,Urban
+MH00305,Shree Medical Center,Private,Secondary,General Medicine,443002,True,379,Buldhana,20.54,76.19,Rural
+MH00306,Sunrise Health Institute,NGO,Primary,Pediatrics,400005,False,180,Mumbai,18.927,72.821,Urban
+MH00309,Sunrise Health Institute,Public,Secondary,Pediatrics,411003,True,313,Pune,18.53,73.86,Urban
+MH00312,Metro Medical Center,Public,Secondary,General Medicine,444001,False,288,Akola,20.705,77.008,Rural
+MH00313,City Care PHC,NGO,Tertiary,Cardiology,400003,True,346,Mumbai,18.959,72.83,Urban
+MH00316,Jan Kalyan Medical Center,Private,Tertiary,Cardiology,440002,True,257,Nagpur,21.15,79.09,Urban
+MH00317,Seva PHC,Private,Primary,Pediatrics,400005,False,243,Mumbai,18.927,72.821,Urban
+MH00319,Seva PHC,Public,Tertiary,Oncology,411001,True,486,Pune,18.5204,73.8567,Urban
+MH00321,Metro Clinic,Public,Tertiary,Cardiology,411003,True,240,Pune,18.53,73.86,Urban
+MH00324,Jan Kalyan Health Institute,Private,Tertiary,Pediatrics,400004,False,326,Mumbai,18.955,72.82,Urban
+MH00325,LifeLine PHC,NGO,Tertiary,Pediatrics,400005,True,166,Mumbai,18.927,72.821,Urban
+MH00326,Seva Clinic,Private,Tertiary,Pediatrics,411003,True,304,Pune,18.53,73.86,Urban
+MH00330,Sunrise Medical Center,NGO,Secondary,Oncology,400003,True,159,Mumbai,18.959,72.83,Urban
+MH00332,Seva Health Institute,Public,Secondary,General Medicine,443002,True,399,Buldhana,20.54,76.19,Rural
+MH00335,Arogya Clinic,NGO,Tertiary,Oncology,422002,True,325,Nashik,20.0,73.78,Urban
+MH00337,Shree PHC,NGO,Secondary,General Medicine,444002,True,79,Akola,20.71,77.015,Rural
+MH00338,Metro Hospital,Private,Tertiary,Cardiology,400005,False,434,Mumbai,18.927,72.821,Urban
+MH00340,Seva Hospital,Private,Tertiary,General Medicine,443002,False,177,Buldhana,20.54,76.19,Rural
+MH00341,City Care Hospital,NGO,Secondary,General Medicine,411002,False,121,Pune,18.525,73.85,Urban
+MH00347,Arogya Medical Center,Public,Primary,Oncology,440002,True,14,Nagpur,21.15,79.09,Urban
+MH00348,Jan Kalyan Hospital,Private,Tertiary,Cardiology,400003,True,384,Mumbai,18.959,72.83,Urban
+MH00353,Shree Hospital,Public,Tertiary,Pediatrics,422002,True,444,Nashik,20.0,73.78,Urban
+MH00354,Shree Clinic,NGO,Tertiary,Pediatrics,411003,True,411,Pune,18.53,73.86,Urban
+MH00362,LifeLine Hospital,Public,Tertiary,Cardiology,400001,False,277,Mumbai,18.9388,72.8354,Urban
+MH00365,Sunrise Health Institute,Private,Primary,Cardiology,422001,True,140,Nashik,19.9975,73.7898,Urban
+MH00366,Seva Health Institute,NGO,Tertiary,Cardiology,440002,True,135,Nagpur,21.15,79.09,Urban
+MH00367,City Care Medical Center,Private,Secondary,General Medicine,442001,True,293,Wardha,20.7453,78.6022,Rural
+MH00368,Metro Clinic,Private,Primary,Pediatrics,411001,True,302,Pune,18.5204,73.8567,Urban
+MH00369,Jan Kalyan Hospital,NGO,Tertiary,General Medicine,442001,True,498,Wardha,20.7453,78.6022,Rural
+MH00373,Arogya Health Institute,Private,Tertiary,General Medicine,441001,True,398,Nagpur Rural,21.3,79.2,Rural
+MH00375,Shree Hospital,Public,Primary,General Medicine,444002,False,244,Akola,20.71,77.015,Rural
+MH00376,Seva Health Institute,Public,Tertiary,Cardiology,411003,True,232,Pune,18.53,73.86,Urban
+MH00379,Seva Clinic,Private,Secondary,Oncology,400004,True,241,Mumbai,18.955,72.82,Urban
+MH00381,Jan Kalyan Clinic,Public,Tertiary,Pediatrics,411002,True,356,Pune,18.525,73.85,Urban
+MH00387,Shree Medical Center,Public,Primary,Cardiology,422002,False,265,Nashik,20.0,73.78,Urban
+MH00388,Metro Health Institute,Private,Primary,Cardiology,411003,True,339,Pune,18.53,73.86,Urban
+MH00389,Arogya Health Institute,Public,Secondary,General Medicine,443002,False,186,Buldhana,20.54,76.19,Rural
+MH00390,Jan Kalyan Medical Center,Private,Primary,Cardiology,422002,False,39,Nashik,20.0,73.78,Urban
+MH00391,Sunrise Health Institute,Private,Tertiary,Oncology,442001,True,146,Wardha,20.7453,78.6022,Rural
+MH00394,Sunrise Health Institute,Private,Primary,Cardiology,400003,True,20,Mumbai,18.959,72.83,Urban
+MH00395,Sunrise Hospital,Private,Tertiary,Pediatrics,400005,True,480,Mumbai,18.927,72.821,Urban
+MH00396,Jan Kalyan Hospital,Public,Primary,General Medicine,400005,False,47,Mumbai,18.927,72.821,Urban
+MH00397,Jan Kalyan Medical Center,NGO,Primary,Cardiology,411001,True,384,Pune,18.5204,73.8567,Urban
+MH00399,LifeLine Medical Center,Private,Tertiary,Cardiology,400005,True,495,Mumbai,18.927,72.821,Urban
+MH00400,Metro Health Institute,Public,Primary,Cardiology,422002,True,489,Nashik,20.0,73.78,Urban
+MH00401,Sunrise Clinic,Private,Tertiary,General Medicine,411002,True,335,Pune,18.525,73.85,Urban
+MH00404,Metro PHC,NGO,Secondary,General Medicine,440001,True,93,Nagpur,21.1458,79.0882,Urban
+MH00406,LifeLine Medical Center,Public,Tertiary,Pediatrics,400003,False,370,Mumbai,18.959,72.83,Urban
+MH00409,Arogya Hospital,Public,Secondary,Cardiology,440001,False,11,Nagpur,21.1458,79.0882,Urban
+MH00410,Metro Hospital,Private,Tertiary,Cardiology,440001,True,115,Nagpur,21.1458,79.0882,Urban
+MH00412,Shree Hospital,NGO,Tertiary,General Medicine,411002,False,105,Pune,18.525,73.85,Urban
+MH00415,City Care Medical Center,NGO,Secondary,General Medicine,444001,True,253,Akola,20.705,77.008,Rural
+MH00416,Shree Hospital,Private,Tertiary,General Medicine,422001,True,71,Nashik,19.9975,73.7898,Urban
+MH00420,Metro Hospital,Private,Primary,Oncology,422001,True,483,Nashik,19.9975,73.7898,Urban
+MH00421,Seva Health Institute,Public,Secondary,General Medicine,443002,False,206,Buldhana,20.54,76.19,Rural
+MH00423,Metro PHC,NGO,Primary,General Medicine,440001,False,20,Nagpur,21.1458,79.0882,Urban
+MH00426,Arogya Medical Center,NGO,Secondary,General Medicine,443002,True,43,Buldhana,20.54,76.19,Rural
+MH00427,Shree Health Institute,Private,Primary,General Medicine,444002,True,98,Akola,20.71,77.015,Rural
+MH00428,Arogya Clinic,Public,Primary,General Medicine,400002,True,150,Mumbai,18.9476,72.8331,Urban
+MH00429,Jan Kalyan Medical Center,NGO,Secondary,Oncology,400004,True,200,Mumbai,18.955,72.82,Urban
+MH00430,Sunrise Health Institute,Private,Primary,General Medicine,444001,False,186,Akola,20.705,77.008,Rural
+MH00431,LifeLine PHC,NGO,Tertiary,Pediatrics,400001,True,447,Mumbai,18.9388,72.8354,Urban
+MH00433,City Care Medical Center,Public,Tertiary,Cardiology,400001,False,374,Mumbai,18.9388,72.8354,Urban
+MH00435,Seva Hospital,NGO,Tertiary,General Medicine,443002,False,162,Buldhana,20.54,76.19,Rural
+MH00436,Seva Medical Center,Public,Secondary,General Medicine,443001,False,345,Buldhana,20.53,76.18,Rural
+MH00437,Shree Clinic,Public,Tertiary,General Medicine,441002,False,348,Nagpur Rural,21.31,79.21,Rural
+MH00439,Metro Hospital,NGO,Tertiary,General Medicine,442002,True,361,Wardha,20.75,78.61,Rural
+MH00441,LifeLine PHC,NGO,Tertiary,General Medicine,442001,False,345,Wardha,20.7453,78.6022,Rural
+MH00443,Shree Health Institute,Private,Secondary,Pediatrics,444001,True,251,Akola,20.705,77.008,Rural
+MH00446,Seva Medical Center,Private,Tertiary,General Medicine,443001,True,241,Buldhana,20.53,76.18,Rural
+MH00447,Shree Clinic,Public,Tertiary,General Medicine,444001,True,76,Akola,20.705,77.008,Rural
+MH00449,Jan Kalyan Hospital,Private,Tertiary,Oncology,400001,True,125,Mumbai,18.9388,72.8354,Urban
+MH00450,Jan Kalyan PHC,Public,Primary,Pediatrics,422001,True,431,Nashik,19.9975,73.7898,Urban
+MH00452,LifeLine PHC,Private,Secondary,General Medicine,442001,False,19,Wardha,20.7453,78.6022,Rural
+MH00453,Arogya Clinic,NGO,Primary,Oncology,400001,True,73,Mumbai,18.9388,72.8354,Urban
+MH00457,Shree Health Institute,NGO,Tertiary,Oncology,400004,True,154,Mumbai,18.955,72.82,Urban
+MH00460,Arogya Hospital,Public,Tertiary,General Medicine,400004,False,86,Mumbai,18.955,72.82,Urban
+MH00462,Shree Medical Center,Public,Primary,General Medicine,441002,False,420,Nagpur Rural,21.31,79.21,Rural
+MH00463,Jan Kalyan Medical Center,NGO,Primary,Cardiology,400002,True,349,Mumbai,18.9476,72.8331,Urban
+MH00466,Sunrise Medical Center,NGO,Primary,General Medicine,400002,True,63,Mumbai,18.9476,72.8331,Urban
+MH00469,Jan Kalyan Hospital,NGO,Tertiary,Oncology,422001,True,499,Nashik,19.9975,73.7898,Urban
+MH00472,Sunrise Medical Center,Public,Primary,General Medicine,443001,False,35,Buldhana,20.53,76.18,Rural
+MH00474,Sunrise Hospital,Private,Secondary,Oncology,440001,True,62,Nagpur,21.1458,79.0882,Urban
+MH00475,Metro Medical Center,Public,Tertiary,General Medicine,400003,False,465,Mumbai,18.959,72.83,Urban
+MH00478,Shree Health Institute,NGO,Secondary,General Medicine,441002,False,81,Nagpur Rural,21.31,79.21,Rural
+MH00479,Metro Hospital,Private,Tertiary,General Medicine,400004,False,120,Mumbai,18.955,72.82,Urban
+MH00482,City Care Health Institute,Private,Tertiary,General Medicine,440002,True,364,Nagpur,21.15,79.09,Urban
+MH00483,LifeLine Clinic,Public,Secondary,General Medicine,422002,False,224,Nashik,20.0,73.78,Urban
+MH00486,Shree PHC,NGO,Primary,General Medicine,442001,False,373,Wardha,20.7453,78.6022,Rural
+MH00488,Metro Hospital,NGO,Primary,Cardiology,400005,True,112,Mumbai,18.927,72.821,Urban
+MH00489,Shree Clinic,Private,Tertiary,Oncology,400002,False,114,Mumbai,18.9476,72.8331,Urban
+MH00491,Shree Hospital,Private,Secondary,General Medicine,411001,True,16,Pune,18.5204,73.8567,Urban
+MH00492,Shree Clinic,NGO,Secondary,General Medicine,443002,True,407,Buldhana,20.54,76.19,Rural
+MH00495,Jan Kalyan Medical Center,NGO,Primary,Oncology,411001,False,261,Pune,18.5204,73.8567,Urban
+MH00497,Metro Hospital,Private,Primary,General Medicine,443001,False,121,Buldhana,20.53,76.18,Rural
+MH00498,Sunrise Health Institute,NGO,Primary,Pediatrics,411002,True,500,Pune,18.525,73.85,Urban
+MH00503,LifeLine Hospital,Private,Tertiary,Cardiology,400003,True,416,Mumbai,18.959,72.83,Urban
+MH00505,Metro Medical Center,Private,Primary,Oncology,400004,True,397,Mumbai,18.955,72.82,Urban
+MH00509,LifeLine Hospital,Public,Primary,Oncology,411003,True,166,Pune,18.53,73.86,Urban
+MH00510,Arogya PHC,Public,Secondary,Oncology,444002,True,123,Akola,20.71,77.015,Rural
+MH00511,Shree Clinic,Public,Primary,General Medicine,422001,False,340,Nashik,19.9975,73.7898,Urban
+MH00513,Jan Kalyan PHC,Public,Tertiary,Pediatrics,400004,True,470,Mumbai,18.955,72.82,Urban
+MH00516,Jan Kalyan Clinic,NGO,Tertiary,Pediatrics,440001,False,406,Nagpur,21.1458,79.0882,Urban
+MH00517,Shree Medical Center,NGO,Primary,Cardiology,422002,False,449,Nashik,20.0,73.78,Urban
+MH00519,City Care Health Institute,NGO,Secondary,General Medicine,442002,False,288,Wardha,20.75,78.61,Rural
+MH00520,Sunrise Clinic,Private,Secondary,Oncology,422001,False,78,Nashik,19.9975,73.7898,Urban
+MH00521,Sunrise Health Institute,NGO,Primary,Cardiology,440002,True,444,Nagpur,21.15,79.09,Urban
+MH00522,LifeLine Health Institute,Public,Secondary,General Medicine,422001,True,386,Nashik,19.9975,73.7898,Urban
+MH00527,Shree Medical Center,Public,Tertiary,Pediatrics,411002,False,464,Pune,18.525,73.85,Urban
+MH00528,City Care Health Institute,Public,Secondary,Oncology,400003,False,118,Mumbai,18.959,72.83,Urban
+MH00529,LifeLine Clinic,Public,Secondary,Oncology,400004,False,425,Mumbai,18.955,72.82,Urban
+MH00531,Arogya Hospital,Public,Tertiary,Oncology,400005,True,466,Mumbai,18.927,72.821,Urban
+MH00532,LifeLine Hospital,Public,Secondary,General Medicine,444002,True,459,Akola,20.71,77.015,Rural
+MH00533,Shree Hospital,Public,Secondary,General Medicine,440001,True,122,Nagpur,21.1458,79.0882,Urban
+MH00534,Metro Health Institute,Public,Tertiary,General Medicine,442001,False,95,Wardha,20.7453,78.6022,Rural
+MH00535,Jan Kalyan Medical Center,NGO,Tertiary,Pediatrics,411003,True,18,Pune,18.53,73.86,Urban
+MH00536,Arogya Health Institute,NGO,Tertiary,Oncology,400005,True,253,Mumbai,18.927,72.821,Urban
+MH00537,City Care Health Institute,NGO,Primary,General Medicine,400005,True,469,Mumbai,18.927,72.821,Urban
+MH00538,Metro Health Institute,Private,Secondary,General Medicine,444002,False,414,Akola,20.71,77.015,Rural
+MH00541,City Care Health Institute,NGO,Primary,Oncology,411003,False,219,Pune,18.53,73.86,Urban
+MH00546,Jan Kalyan Health Institute,NGO,Tertiary,Cardiology,400002,True,421,Mumbai,18.9476,72.8331,Urban
+MH00547,Seva Clinic,Private,Tertiary,Pediatrics,400003,False,50,Mumbai,18.959,72.83,Urban
+MH00549,LifeLine Medical Center,Private,Primary,Pediatrics,440002,True,411,Nagpur,21.15,79.09,Urban
+MH00551,Shree Medical Center,Private,Tertiary,Cardiology,422001,True,387,Nashik,19.9975,73.7898,Urban
+MH00553,Shree Clinic,NGO,Primary,Oncology,411003,False,99,Pune,18.53,73.86,Urban
+MH00555,Shree Health Institute,NGO,Secondary,Oncology,411003,True,397,Pune,18.53,73.86,Urban
+MH00556,Jan Kalyan Medical Center,NGO,Secondary,General Medicine,441001,False,44,Nagpur Rural,21.3,79.2,Rural
+MH00557,Metro Clinic,NGO,Tertiary,Pediatrics,411001,False,274,Pune,18.5204,73.8567,Urban
+MH00558,City Care PHC,Public,Secondary,Cardiology,411001,True,253,Pune,18.5204,73.8567,Urban
+MH00561,Seva Hospital,Public,Tertiary,General Medicine,444001,True,444,Akola,20.705,77.008,Rural
+MH00562,Sunrise PHC,NGO,Secondary,General Medicine,422001,False,103,Nashik,19.9975,73.7898,Urban
+MH00563,Shree Medical Center,Public,Tertiary,General Medicine,440002,False,491,Nagpur,21.15,79.09,Urban
+MH00564,City Care Health Institute,Private,Secondary,General Medicine,442001,True,367,Wardha,20.7453,78.6022,Rural
+MH00567,LifeLine Medical Center,Private,Primary,Pediatrics,411002,False,153,Pune,18.525,73.85,Urban
+MH00569,Arogya Health Institute,Private,Secondary,Pediatrics,400005,True,100,Mumbai,18.927,72.821,Urban
+MH00570,Metro Medical Center,Public,Tertiary,General Medicine,411001,False,138,Pune,18.5204,73.8567,Urban
+MH00572,Seva Medical Center,NGO,Secondary,Oncology,411002,False,186,Pune,18.525,73.85,Urban
+MH00575,Shree Medical Center,NGO,Primary,General Medicine,443001,False,444,Buldhana,20.53,76.18,Rural
+MH00576,Seva Hospital,Public,Secondary,Oncology,411001,False,319,Pune,18.5204,73.8567,Urban
+MH00577,Metro PHC,Private,Secondary,General Medicine,444002,False,95,Akola,20.71,77.015,Rural
+MH00579,LifeLine Medical Center,Public,Primary,Oncology,440001,True,404,Nagpur,21.1458,79.0882,Urban
+MH00580,Metro Health Institute,Public,Primary,Cardiology,400005,False,168,Mumbai,18.927,72.821,Urban
+MH00581,Arogya Clinic,NGO,Secondary,Cardiology,400005,True,24,Mumbai,18.927,72.821,Urban
+MH00584,Shree PHC,Private,Tertiary,Pediatrics,400003,False,221,Mumbai,18.959,72.83,Urban
+MH00585,Shree Clinic,Private,Primary,Pediatrics,400005,False,283,Mumbai,18.927,72.821,Urban
+MH00590,Sunrise PHC,NGO,Tertiary,Cardiology,411001,True,283,Pune,18.5204,73.8567,Urban
+MH00594,Sunrise Clinic,Public,Secondary,Oncology,441001,True,207,Nagpur Rural,21.3,79.2,Rural
+MH00595,Sunrise Clinic,NGO,Primary,Oncology,400004,True,252,Mumbai,18.955,72.82,Urban
+MH00596,Metro PHC,Private,Primary,Oncology,400002,True,139,Mumbai,18.9476,72.8331,Urban
+MH00597,Sunrise PHC,Public,Secondary,General Medicine,442002,True,334,Wardha,20.75,78.61,Rural
+MH00599,City Care Health Institute,NGO,Secondary,Pediatrics,400005,True,137,Mumbai,18.927,72.821,Urban
+MH00601,LifeLine Health Institute,Public,Primary,General Medicine,411001,False,422,Pune,18.5204,73.8567,Urban
+MH00602,Sunrise Clinic,Public,Tertiary,Pediatrics,400005,True,258,Mumbai,18.927,72.821,Urban
+MH00604,Sunrise PHC,NGO,Tertiary,Cardiology,440002,False,429,Nagpur,21.15,79.09,Urban
+MH00606,City Care Health Institute,Private,Tertiary,Oncology,400003,False,107,Mumbai,18.959,72.83,Urban
+MH00608,Seva Hospital,Public,Primary,Oncology,442002,True,60,Wardha,20.75,78.61,Rural
+MH00609,City Care Health Institute,NGO,Secondary,Oncology,440002,False,35,Nagpur,21.15,79.09,Urban
+MH00614,LifeLine Health Institute,NGO,Tertiary,General Medicine,400004,False,355,Mumbai,18.955,72.82,Urban
+MH00616,LifeLine Health Institute,NGO,Secondary,General Medicine,443001,False,442,Buldhana,20.53,76.18,Rural
+MH00617,Jan Kalyan Medical Center,NGO,Secondary,General Medicine,443001,True,202,Buldhana,20.53,76.18,Rural
+MH00618,Shree PHC,Private,Secondary,General Medicine,441001,False,315,Nagpur Rural,21.3,79.2,Rural
+MH00620,Shree Health Institute,NGO,Tertiary,Cardiology,422001,True,245,Nashik,19.9975,73.7898,Urban
+MH00621,Jan Kalyan Clinic,Public,Secondary,Cardiology,422001,False,425,Nashik,19.9975,73.7898,Urban
+MH00626,LifeLine PHC,NGO,Tertiary,Oncology,400002,False,238,Mumbai,18.9476,72.8331,Urban
+MH00628,City Care Health Institute,Private,Secondary,Pediatrics,440002,True,400,Nagpur,21.15,79.09,Urban
+MH00630,Seva PHC,Private,Secondary,Cardiology,422001,False,226,Nashik,19.9975,73.7898,Urban
+MH00632,Jan Kalyan Health Institute,Private,Tertiary,General Medicine,400002,True,112,Mumbai,18.9476,72.8331,Urban
+MH00633,Jan Kalyan Clinic,NGO,Primary,Cardiology,400002,True,454,Mumbai,18.9476,72.8331,Urban
+MH00640,City Care Hospital,Public,Tertiary,Pediatrics,440001,True,19,Nagpur,21.1458,79.0882,Urban
+MH00641,Jan Kalyan PHC,Private,Tertiary,Pediatrics,440002,True,330,Nagpur,21.15,79.09,Urban
+MH00643,LifeLine Hospital,NGO,Secondary,General Medicine,422002,True,223,Nashik,20.0,73.78,Urban
+MH00648,Shree Clinic,Public,Primary,General Medicine,400001,False,320,Mumbai,18.9388,72.8354,Urban
+MH00649,Arogya Health Institute,Public,Primary,Cardiology,411002,False,78,Pune,18.525,73.85,Urban
+MH00650,Sunrise PHC,Public,Secondary,Cardiology,400005,True,26,Mumbai,18.927,72.821,Urban
+MH00655,City Care Health Institute,Private,Tertiary,General Medicine,441002,False,213,Nagpur Rural,21.31,79.21,Rural
+MH00656,Shree PHC,Private,Primary,General Medicine,422002,True,247,Nashik,20.0,73.78,Urban
+MH00657,Sunrise Hospital,NGO,Tertiary,General Medicine,422001,True,211,Nashik,19.9975,73.7898,Urban
+MH00658,Metro PHC,Private,Primary,General Medicine,422001,True,461,Nashik,19.9975,73.7898,Urban
+MH00660,Seva Medical Center,NGO,Secondary,Oncology,411003,True,203,Pune,18.53,73.86,Urban
+MH00661,Metro Hospital,Public,Secondary,Cardiology,400005,True,101,Mumbai,18.927,72.821,Urban
+MH00663,LifeLine Clinic,Public,Tertiary,General Medicine,441001,False,288,Nagpur Rural,21.3,79.2,Rural
+MH00664,City Care Health Institute,Private,Primary,Pediatrics,440001,False,50,Nagpur,21.1458,79.0882,Urban
+MH00666,LifeLine Clinic,Public,Tertiary,General Medicine,400005,False,179,Mumbai,18.927,72.821,Urban
+MH00667,Seva Hospital,Public,Secondary,General Medicine,442001,True,243,Wardha,20.7453,78.6022,Rural
+MH00668,Jan Kalyan Hospital,Public,Secondary,General Medicine,411003,False,441,Pune,18.53,73.86,Urban
+MH00671,Shree Medical Center,NGO,Secondary,General Medicine,422001,False,484,Nashik,19.9975,73.7898,Urban
+MH00674,Arogya Health Institute,Private,Secondary,Oncology,411002,True,15,Pune,18.525,73.85,Urban
+MH00675,Arogya PHC,Private,Primary,Oncology,440002,True,68,Nagpur,21.15,79.09,Urban
+MH00676,Jan Kalyan PHC,Private,Tertiary,General Medicine,400001,True,179,Mumbai,18.9388,72.8354,Urban
+MH00677,Jan Kalyan Medical Center,Private,Primary,Cardiology,440001,False,466,Nagpur,21.1458,79.0882,Urban
+MH00678,Jan Kalyan Medical Center,Private,Tertiary,Pediatrics,440002,False,294,Nagpur,21.15,79.09,Urban
+MH00679,City Care Clinic,NGO,Tertiary,Cardiology,411002,True,153,Pune,18.525,73.85,Urban
+MH00683,City Care Clinic,Public,Secondary,General Medicine,440001,True,107,Nagpur,21.1458,79.0882,Urban
+MH00684,Jan Kalyan Medical Center,NGO,Tertiary,Cardiology,411001,True,430,Pune,18.5204,73.8567,Urban
+MH00685,LifeLine Clinic,NGO,Primary,Cardiology,440002,False,487,Nagpur,21.15,79.09,Urban
+MH00686,City Care Health Institute,Public,Secondary,Cardiology,400002,False,21,Mumbai,18.9476,72.8331,Urban
+MH00688,Seva PHC,Public,Primary,General Medicine,400001,True,115,Mumbai,18.9388,72.8354,Urban
+MH00690,Shree Health Institute,Private,Tertiary,Cardiology,400005,True,64,Mumbai,18.927,72.821,Urban
+MH00691,Metro Hospital,Public,Secondary,General Medicine,422002,False,325,Nashik,20.0,73.78,Urban
+MH00694,Arogya Clinic,Public,Tertiary,Pediatrics,411002,False,413,Pune,18.525,73.85,Urban
+MH00695,Jan Kalyan Medical Center,Private,Primary,Pediatrics,400004,False,443,Mumbai,18.955,72.82,Urban
+MH00696,LifeLine PHC,Private,Tertiary,Cardiology,440002,True,176,Nagpur,21.15,79.09,Urban
+MH00698,LifeLine Medical Center,Private,Primary,Pediatrics,422001,False,300,Nashik,19.9975,73.7898,Urban
+MH00699,Jan Kalyan Health Institute,NGO,Primary,Oncology,400003,False,68,Mumbai,18.959,72.83,Urban
+MH00700,Sunrise PHC,NGO,Primary,General Medicine,442001,False,45,Wardha,20.7453,78.6022,Rural
+MH00701,Seva Health Institute,Private,Secondary,Cardiology,400002,True,464,Mumbai,18.9476,72.8331,Urban
+MH00704,Jan Kalyan Hospital,NGO,Primary,Pediatrics,440002,True,446,Nagpur,21.15,79.09,Urban
+MH00705,Shree Hospital,Private,Tertiary,General Medicine,441001,False,66,Nagpur Rural,21.3,79.2,Rural
+MH00707,Metro Medical Center,NGO,Primary,Cardiology,440001,False,441,Nagpur,21.1458,79.0882,Urban
+MH00709,City Care Clinic,NGO,Secondary,Cardiology,400005,False,450,Mumbai,18.927,72.821,Urban
+MH00710,Sunrise Health Institute,Private,Tertiary,Pediatrics,440002,False,206,Nagpur,21.15,79.09,Urban
+MH00711,Jan Kalyan Clinic,Public,Secondary,Pediatrics,422001,True,374,Nashik,19.9975,73.7898,Urban
+MH00712,Shree Medical Center,NGO,Tertiary,Oncology,400002,False,67,Mumbai,18.9476,72.8331,Urban
+MH00715,City Care PHC,NGO,Primary,General Medicine,440002,False,225,Nagpur,21.15,79.09,Urban
+MH00716,Jan Kalyan PHC,Private,Primary,Oncology,422002,False,41,Nashik,20.0,73.78,Urban
+MH00719,Shree Hospital,NGO,Primary,Oncology,422001,False,199,Nashik,19.9975,73.7898,Urban
+MH00720,LifeLine PHC,NGO,Primary,General Medicine,440002,False,53,Nagpur,21.15,79.09,Urban
+MH00722,Sunrise Clinic,Public,Tertiary,Pediatrics,443002,False,396,Buldhana,20.54,76.19,Rural
+MH00728,City Care Hospital,Public,Secondary,Oncology,400004,False,122,Mumbai,18.955,72.82,Urban
+MH00729,Shree PHC,Public,Primary,Cardiology,400003,True,496,Mumbai,18.959,72.83,Urban
+MH00731,Seva Clinic,Private,Secondary,Oncology,400003,False,403,Mumbai,18.959,72.83,Urban
+MH00733,Jan Kalyan Hospital,Private,Secondary,Pediatrics,400003,True,322,Mumbai,18.959,72.83,Urban
+MH00735,Seva Medical Center,NGO,Secondary,Cardiology,400003,False,407,Mumbai,18.959,72.83,Urban
+MH00736,Sunrise Hospital,Private,Primary,General Medicine,400001,False,146,Mumbai,18.9388,72.8354,Urban
+MH00737,LifeLine PHC,Private,Tertiary,Pediatrics,440001,False,442,Nagpur,21.1458,79.0882,Urban
+MH00738,Seva Health Institute,Public,Primary,Cardiology,440001,False,180,Nagpur,21.1458,79.0882,Urban
+MH00740,Sunrise PHC,NGO,Primary,General Medicine,400002,True,163,Mumbai,18.9476,72.8331,Urban
+MH00741,Metro Hospital,NGO,Tertiary,General Medicine,400003,False,386,Mumbai,18.959,72.83,Urban
+MH00742,Arogya Clinic,Public,Primary,Cardiology,422001,False,42,Nashik,19.9975,73.7898,Urban
+MH00743,Shree Medical Center,NGO,Secondary,Cardiology,441001,True,182,Nagpur Rural,21.3,79.2,Rural
+MH00744,City Care Medical Center,Public,Primary,General Medicine,444002,True,389,Akola,20.71,77.015,Rural
+MH00747,LifeLine Health Institute,Public,Primary,General Medicine,422002,True,42,Nashik,20.0,73.78,Urban
+MH00748,Arogya Medical Center,Private,Tertiary,Cardiology,411001,True,174,Pune,18.5204,73.8567,Urban
+MH00749,Arogya Hospital,NGO,Primary,Pediatrics,400004,False,96,Mumbai,18.955,72.82,Urban
+MH00750,Jan Kalyan Health Institute,Public,Secondary,Cardiology,422001,True,415,Nashik,19.9975,73.7898,Urban
+MH00751,Metro Clinic,Public,Secondary,Cardiology,400001,True,371,Mumbai,18.9388,72.8354,Urban
+MH00753,Sunrise Medical Center,Public,Primary,Oncology,400002,False,323,Mumbai,18.9476,72.8331,Urban
+MH00756,Arogya Hospital,Public,Tertiary,General Medicine,444001,True,353,Akola,20.705,77.008,Rural
+MH00758,Seva Hospital,NGO,Primary,Pediatrics,400001,True,46,Mumbai,18.9388,72.8354,Urban
+MH00762,Metro PHC,Public,Secondary,General Medicine,443002,True,181,Buldhana,20.54,76.19,Rural
+MH00763,LifeLine Hospital,NGO,Tertiary,Cardiology,400005,False,244,Mumbai,18.927,72.821,Urban
+MH00767,City Care Medical Center,Public,Primary,Cardiology,444002,False,255,Akola,20.71,77.015,Rural
+MH00768,Seva Medical Center,Private,Primary,Oncology,400001,False,496,Mumbai,18.9388,72.8354,Urban
+MH00769,Arogya Clinic,Private,Secondary,Cardiology,400003,False,92,Mumbai,18.959,72.83,Urban
+MH00773,Seva Health Institute,Private,Tertiary,General Medicine,444002,False,464,Akola,20.71,77.015,Rural
+MH00774,City Care Hospital,Private,Secondary,Pediatrics,400002,True,341,Mumbai,18.9476,72.8331,Urban
+MH00775,Seva Health Institute,NGO,Primary,Cardiology,411001,True,342,Pune,18.5204,73.8567,Urban
+MH00782,City Care Clinic,NGO,Tertiary,Pediatrics,422001,False,258,Nashik,19.9975,73.7898,Urban
+MH00788,City Care Medical Center,Private,Primary,General Medicine,443001,False,341,Buldhana,20.53,76.18,Rural
+MH00789,Shree Medical Center,Private,Tertiary,Oncology,422001,False,183,Nashik,19.9975,73.7898,Urban
+MH00790,Seva Medical Center,Public,Primary,Pediatrics,400004,False,326,Mumbai,18.955,72.82,Urban
+MH00791,Arogya Medical Center,Private,Primary,Oncology,422002,True,410,Nashik,20.0,73.78,Urban
+MH00793,Metro Clinic,Private,Secondary,General Medicine,440002,False,213,Nagpur,21.15,79.09,Urban
+MH00796,Metro Medical Center,Public,Tertiary,Cardiology,400005,False,454,Mumbai,18.927,72.821,Urban
+MH00798,LifeLine Health Institute,Private,Tertiary,Cardiology,400005,False,158,Mumbai,18.927,72.821,Urban
+MH00800,City Care Clinic,Private,Secondary,Oncology,444001,False,223,Akola,20.705,77.008,Rural
+MH00801,LifeLine Medical Center,NGO,Tertiary,General Medicine,400004,False,44,Mumbai,18.955,72.82,Urban
+MH00804,Jan Kalyan Medical Center,NGO,Primary,Pediatrics,400002,False,335,Mumbai,18.9476,72.8331,Urban
+MH00805,Jan Kalyan Hospital,Private,Secondary,Oncology,400003,True,401,Mumbai,18.959,72.83,Urban
+MH00806,Seva Health Institute,Public,Tertiary,General Medicine,411001,False,148,Pune,18.5204,73.8567,Urban
+MH00807,Jan Kalyan Hospital,NGO,Tertiary,Cardiology,400005,False,200,Mumbai,18.927,72.821,Urban
+MH00808,Sunrise Medical Center,Private,Primary,Oncology,400005,True,417,Mumbai,18.927,72.821,Urban
+MH00809,Seva Medical Center,Private,Primary,General Medicine,400005,False,188,Mumbai,18.927,72.821,Urban
+MH00811,Shree Hospital,NGO,Primary,Oncology,400005,False,74,Mumbai,18.927,72.821,Urban
+MH00812,Arogya Clinic,Public,Secondary,Cardiology,400004,False,397,Mumbai,18.955,72.82,Urban
+MH00813,Metro Hospital,Public,Primary,Oncology,440002,False,70,Nagpur,21.15,79.09,Urban
+MH00814,Shree Hospital,Public,Secondary,General Medicine,400004,True,310,Mumbai,18.955,72.82,Urban
+MH00815,Arogya Clinic,NGO,Secondary,General Medicine,400005,False,495,Mumbai,18.927,72.821,Urban
+MH00818,Seva Clinic,NGO,Tertiary,Cardiology,422001,True,102,Nashik,19.9975,73.7898,Urban
+MH00820,Sunrise Hospital,NGO,Primary,Oncology,411002,True,52,Pune,18.525,73.85,Urban
+MH00821,Jan Kalyan Medical Center,Public,Secondary,Oncology,422002,False,125,Nashik,20.0,73.78,Urban
+MH00822,Metro PHC,Private,Primary,General Medicine,444001,False,101,Akola,20.705,77.008,Rural
+MH00823,City Care Medical Center,NGO,Primary,Oncology,440002,True,71,Nagpur,21.15,79.09,Urban
+MH00824,LifeLine Medical Center,Private,Tertiary,Oncology,400004,True,43,Mumbai,18.955,72.82,Urban
+MH00825,Jan Kalyan Clinic,Private,Primary,Cardiology,411003,False,381,Pune,18.53,73.86,Urban
+MH00828,Sunrise Clinic,NGO,Primary,General Medicine,400002,False,357,Mumbai,18.9476,72.8331,Urban
+MH00829,City Care Clinic,Private,Tertiary,Pediatrics,400005,True,399,Mumbai,18.927,72.821,Urban
+MH00830,Seva Health Institute,Private,Secondary,Pediatrics,440001,False,287,Nagpur,21.1458,79.0882,Urban
+MH00831,Jan Kalyan Health Institute,NGO,Primary,General Medicine,441002,True,206,Nagpur Rural,21.31,79.21,Rural
+MH00832,Sunrise PHC,Private,Secondary,Cardiology,400002,False,462,Mumbai,18.9476,72.8331,Urban
+MH00833,LifeLine Medical Center,Private,Primary,Pediatrics,411003,True,301,Pune,18.53,73.86,Urban
+MH00834,Sunrise Health Institute,NGO,Tertiary,Oncology,440001,True,269,Nagpur,21.1458,79.0882,Urban
+MH00835,City Care Medical Center,Private,Secondary,Oncology,411003,False,402,Pune,18.53,73.86,Urban
+MH00836,Shree PHC,Public,Primary,General Medicine,400005,False,424,Mumbai,18.927,72.821,Urban
+MH00837,City Care PHC,Private,Primary,Pediatrics,411002,True,348,Pune,18.525,73.85,Urban
+MH00838,Arogya Clinic,Public,Tertiary,General Medicine,400003,True,454,Mumbai,18.959,72.83,Urban
+MH00839,Shree Hospital,Private,Primary,Cardiology,411001,False,300,Pune,18.5204,73.8567,Urban
+MH00840,Metro PHC,Public,Tertiary,General Medicine,400001,False,302,Mumbai,18.9388,72.8354,Urban
+MH00843,Sunrise Hospital,NGO,Primary,Pediatrics,400002,False,421,Mumbai,18.9476,72.8331,Urban
+MH00845,Seva Health Institute,NGO,Secondary,General Medicine,411002,False,268,Pune,18.525,73.85,Urban
+MH00850,Seva Clinic,Private,Secondary,General Medicine,442001,True,217,Wardha,20.7453,78.6022,Rural
+MH00853,LifeLine Hospital,NGO,Secondary,General Medicine,441002,True,170,Nagpur Rural,21.31,79.21,Rural
+MH00854,Shree Hospital,Private,Secondary,Pediatrics,400003,True,130,Mumbai,18.959,72.83,Urban
+MH00855,Seva Health Institute,NGO,Tertiary,General Medicine,444002,False,264,Akola,20.71,77.015,Rural
+MH00856,Seva Clinic,NGO,Primary,General Medicine,443001,False,422,Buldhana,20.53,76.18,Rural
+MH00858,Shree Health Institute,Public,Secondary,Pediatrics,400004,False,253,Mumbai,18.955,72.82,Urban
+MH00859,Arogya PHC,Public,Secondary,General Medicine,411002,True,340,Pune,18.525,73.85,Urban
+MH00861,Seva Health Institute,Public,Secondary,General Medicine,411003,False,164,Pune,18.53,73.86,Urban
+MH00862,Seva Clinic,Private,Primary,General Medicine,442001,False,460,Wardha,20.7453,78.6022,Rural
+MH00863,Metro Hospital,Private,Primary,General Medicine,444001,False,484,Akola,20.705,77.008,Rural
+MH00864,Jan Kalyan Medical Center,Public,Primary,Cardiology,440002,False,318,Nagpur,21.15,79.09,Urban
+MH00865,Jan Kalyan Medical Center,NGO,Primary,General Medicine,442001,True,11,Wardha,20.7453,78.6022,Rural
+MH00866,Metro Clinic,NGO,Secondary,Cardiology,400003,True,274,Mumbai,18.959,72.83,Urban
+MH00867,LifeLine Health Institute,NGO,Secondary,General Medicine,443001,True,143,Buldhana,20.53,76.18,Rural
+MH00870,Seva Medical Center,Public,Secondary,Cardiology,442001,False,317,Wardha,20.7453,78.6022,Rural
+MH00871,Shree Clinic,Public,Secondary,Cardiology,422001,False,405,Nashik,19.9975,73.7898,Urban
+MH00872,Sunrise Medical Center,Public,Primary,General Medicine,442002,False,157,Wardha,20.75,78.61,Rural
+MH00874,Arogya Medical Center,Public,Secondary,General Medicine,441001,False,130,Nagpur Rural,21.3,79.2,Rural
+MH00879,City Care Health Institute,Public,Secondary,General Medicine,440001,False,77,Nagpur,21.1458,79.0882,Urban
+MH00882,Shree Health Institute,Private,Secondary,General Medicine,443001,False,401,Buldhana,20.53,76.18,Rural
+MH00883,LifeLine Health Institute,NGO,Tertiary,General Medicine,441002,True,127,Nagpur Rural,21.31,79.21,Rural
+MH00885,Sunrise PHC,NGO,Tertiary,Cardiology,440001,True,73,Nagpur,21.1458,79.0882,Urban
+MH00887,Arogya Health Institute,Public,Tertiary,General Medicine,442001,True,136,Wardha,20.7453,78.6022,Rural
+MH00888,Sunrise Hospital,Private,Primary,Pediatrics,400004,True,438,Mumbai,18.955,72.82,Urban
+MH00889,Jan Kalyan Clinic,Public,Primary,Pediatrics,440001,False,314,Nagpur,21.1458,79.0882,Urban
+MH00894,Metro PHC,NGO,Tertiary,General Medicine,400004,True,260,Mumbai,18.955,72.82,Urban
+MH00896,Jan Kalyan Health Institute,Public,Secondary,Cardiology,400003,False,247,Mumbai,18.959,72.83,Urban
+MH00897,Arogya Clinic,Private,Tertiary,Cardiology,440002,False,233,Nagpur,21.15,79.09,Urban
+MH00899,City Care Health Institute,Public,Primary,Pediatrics,440002,True,247,Nagpur,21.15,79.09,Urban
+MH00900,Shree PHC,Private,Tertiary,Cardiology,440002,False,101,Nagpur,21.15,79.09,Urban
+MH00902,Sunrise Health Institute,Private,Secondary,General Medicine,442001,True,392,Wardha,20.7453,78.6022,Rural
+MH00903,Shree Hospital,Private,Tertiary,Cardiology,411003,True,345,Pune,18.53,73.86,Urban
+MH00905,Jan Kalyan Medical Center,Private,Primary,Cardiology,400001,True,366,Mumbai,18.9388,72.8354,Urban
+MH00907,Shree Medical Center,Public,Secondary,Cardiology,400004,True,388,Mumbai,18.955,72.82,Urban
+MH00910,Shree Hospital,Private,Secondary,Oncology,422001,False,128,Nashik,19.9975,73.7898,Urban
+MH00912,Sunrise Hospital,Private,Tertiary,General Medicine,443002,False,20,Buldhana,20.54,76.19,Rural
+MH00915,Jan Kalyan Medical Center,Public,Tertiary,Oncology,400003,True,98,Mumbai,18.959,72.83,Urban
+MH00917,Arogya Clinic,NGO,Primary,General Medicine,443002,False,356,Buldhana,20.54,76.19,Rural
+MH00918,LifeLine Clinic,NGO,Primary,General Medicine,443001,True,71,Buldhana,20.53,76.18,Rural
+MH00919,Arogya Medical Center,Private,Secondary,General Medicine,441002,False,468,Nagpur Rural,21.31,79.21,Rural
+MH00920,LifeLine Health Institute,NGO,Tertiary,General Medicine,400002,False,419,Mumbai,18.9476,72.8331,Urban
+MH00921,Sunrise Hospital,Public,Tertiary,General Medicine,400004,True,269,Mumbai,18.955,72.82,Urban
+MH00922,Seva Clinic,NGO,Primary,General Medicine,443002,False,372,Buldhana,20.54,76.19,Rural
+MH00924,LifeLine Hospital,Public,Secondary,General Medicine,441001,False,184,Nagpur Rural,21.3,79.2,Rural
+MH00927,City Care Medical Center,Public,Primary,General Medicine,444002,True,183,Akola,20.71,77.015,Rural
+MH00928,Jan Kalyan Medical Center,Public,Secondary,Oncology,400002,True,472,Mumbai,18.9476,72.8331,Urban
+MH00930,Jan Kalyan Hospital,Private,Tertiary,Oncology,400005,False,339,Mumbai,18.927,72.821,Urban
+MH00931,Arogya Health Institute,NGO,Tertiary,General Medicine,411002,False,407,Pune,18.525,73.85,Urban
+MH00932,Arogya PHC,Public,Primary,Oncology,411003,True,276,Pune,18.53,73.86,Urban
+MH00933,Shree Clinic,Public,Tertiary,Pediatrics,440002,True,21,Nagpur,21.15,79.09,Urban
+MH00935,City Care PHC,Private,Tertiary,Cardiology,400004,True,239,Mumbai,18.955,72.82,Urban
+MH00937,Shree PHC,NGO,Tertiary,Oncology,400005,True,63,Mumbai,18.927,72.821,Urban
+MH00938,Jan Kalyan Health Institute,NGO,Primary,General Medicine,443002,True,374,Buldhana,20.54,76.19,Rural
+MH00939,Metro Medical Center,Public,Primary,Pediatrics,400005,False,49,Mumbai,18.927,72.821,Urban
+MH00940,Jan Kalyan Health Institute,Private,Tertiary,General Medicine,411003,False,335,Pune,18.53,73.86,Urban
+MH00942,LifeLine Medical Center,NGO,Secondary,General Medicine,440002,True,365,Nagpur,21.15,79.09,Urban
+MH00944,Metro Hospital,Public,Secondary,Oncology,400002,True,200,Mumbai,18.9476,72.8331,Urban
+MH00945,Shree PHC,Private,Secondary,Cardiology,400005,False,34,Mumbai,18.927,72.821,Urban
+MH00946,Shree PHC,Public,Primary,Cardiology,444001,False,44,Akola,20.705,77.008,Rural
+MH00949,Jan Kalyan Hospital,NGO,Tertiary,Cardiology,411003,False,183,Pune,18.53,73.86,Urban
+MH00956,Seva Clinic,Private,Secondary,Oncology,400002,False,102,Mumbai,18.9476,72.8331,Urban
+MH00957,City Care Hospital,Private,Secondary,Pediatrics,400005,False,142,Mumbai,18.927,72.821,Urban
+MH00958,Metro Hospital,Public,Primary,Oncology,422002,False,270,Nashik,20.0,73.78,Urban
+MH00960,Metro Clinic,Public,Secondary,Oncology,422001,True,400,Nashik,19.9975,73.7898,Urban
+MH00963,Sunrise Health Institute,Private,Tertiary,Pediatrics,441001,False,149,Nagpur Rural,21.3,79.2,Rural
+MH00964,Shree Medical Center,Private,Tertiary,Pediatrics,440002,True,388,Nagpur,21.15,79.09,Urban
+MH00965,Seva PHC,Public,Secondary,Oncology,400005,False,459,Mumbai,18.927,72.821,Urban
+MH00966,Metro Clinic,NGO,Tertiary,General Medicine,443001,False,335,Buldhana,20.53,76.18,Rural
+MH00967,Shree Medical Center,Private,Primary,Pediatrics,411001,False,316,Pune,18.5204,73.8567,Urban
+MH00968,Jan Kalyan Hospital,NGO,Primary,Oncology,400001,True,471,Mumbai,18.9388,72.8354,Urban
+MH00969,City Care Clinic,Private,Tertiary,General Medicine,444001,True,413,Akola,20.705,77.008,Rural
+MH00970,Seva Health Institute,Public,Tertiary,Pediatrics,400004,False,433,Mumbai,18.955,72.82,Urban
+MH00972,City Care Clinic,NGO,Primary,General Medicine,443002,False,423,Buldhana,20.54,76.19,Rural
+MH00973,Arogya Clinic,Private,Secondary,General Medicine,440001,True,13,Nagpur,21.1458,79.0882,Urban
+MH00974,Arogya Medical Center,Public,Secondary,Cardiology,440001,True,347,Nagpur,21.1458,79.0882,Urban
+MH00979,City Care Medical Center,Public,Secondary,General Medicine,422001,True,363,Nashik,19.9975,73.7898,Urban
+MH00981,Sunrise Medical Center,Public,Tertiary,General Medicine,443001,True,65,Buldhana,20.53,76.18,Rural
+MH00982,Sunrise Clinic,Private,Primary,General Medicine,444002,True,407,Akola,20.71,77.015,Rural
+MH00983,Sunrise Hospital,NGO,Secondary,General Medicine,400003,True,203,Mumbai,18.959,72.83,Urban
+MH00985,Seva Hospital,NGO,Primary,Pediatrics,411003,False,129,Pune,18.53,73.86,Urban
+MH00987,City Care Medical Center,NGO,Secondary,Cardiology,400004,True,313,Mumbai,18.955,72.82,Urban
+MH00988,Arogya Health Institute,Public,Tertiary,Pediatrics,411002,False,105,Pune,18.525,73.85,Urban
+MH00989,Arogya Clinic,Public,Primary,Pediatrics,422001,False,169,Nashik,19.9975,73.7898,Urban
+MH00992,Arogya Clinic,NGO,Primary,General Medicine,443001,False,365,Buldhana,20.53,76.18,Rural
+MH00994,Jan Kalyan Clinic,Public,Secondary,General Medicine,441002,True,337,Nagpur Rural,21.31,79.21,Rural
+MH00995,Arogya Clinic,Private,Tertiary,Oncology,440001,False,423,Nagpur,21.1458,79.0882,Urban
+MH00996,Metro Clinic,Private,Primary,General Medicine,441001,True,193,Nagpur Rural,21.3,79.2,Rural

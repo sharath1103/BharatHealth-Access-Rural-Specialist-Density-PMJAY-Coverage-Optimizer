@@ -1,0 +1,1001 @@
+Facility_ID,Facility_Name,Facility_Type,Level,Specialty,Pincode,Is_PMJAY_Empanelled,Total_Beds
+MH00001,Seva Hospital,NGO,Secondary,Oncology,400005,True,312
+MH00002,Metro Hospital,Public,Primary,Oncology,440002,True,376
+MH00003,Metro Clinic,Private,Tertiary,General Medicine,400001,True,367
+MH00004,Metro PHC,Private,Primary,Cardiology,411001,False,59
+MH00005,Jan Kalyan PHC,NGO,Secondary,General Medicine,443005,False,50
+MH00006,Shree Health Institute,Private,Tertiary,Cardiology,400003,True,405
+MH00007,Shree Hospital,Public,Primary,Oncology,411005,False,93
+MH00008,Jan Kalyan PHC,Public,Tertiary,Cardiology,431001,True,283
+MH00009,Arogya Clinic,Private,Secondary,Oncology,431001,True,360
+MH00010,Jan Kalyan Hospital,Public,Primary,General Medicine,443003,True,477
+MH00011,Jan Kalyan Clinic,NGO,Secondary,Pediatrics,431001,False,81
+MH00012,Arogya Health Institute,NGO,Secondary,General Medicine,443004,False,195
+MH00013,Arogya Clinic,NGO,Secondary,General Medicine,400002,True,331
+MH00014,LifeLine Medical Center,NGO,Primary,General Medicine,422002,False,293
+MH00015,City Care Hospital,NGO,Tertiary,Oncology,443001,False,90
+MH00016,Sunrise Hospital,NGO,Tertiary,General Medicine,440002,True,455
+MH00017,Shree Health Institute,NGO,Primary,Oncology,400006,True,316
+MH00018,Jan Kalyan Medical Center,Public,Primary,General Medicine,442005,True,459
+MH00019,Seva Hospital,NGO,Secondary,General Medicine,444003,True,347
+MH00020,Sunrise Health Institute,Public,Secondary,Pediatrics,422002,True,485
+MH00021,Arogya PHC,Private,Tertiary,General Medicine,411005,False,71
+MH00022,Arogya Clinic,Public,Secondary,Cardiology,440003,True,13
+MH00023,Seva Hospital,Public,Primary,Pediatrics,443001,True,152
+MH00024,Sunrise Clinic,NGO,Primary,General Medicine,444004,True,411
+MH00025,Sunrise Medical Center,Public,Primary,Pediatrics,411004,False,249
+MH00026,City Care Hospital,Public,Secondary,General Medicine,441004,True,284
+MH00027,Sunrise Clinic,Private,Primary,General Medicine,400008,True,236
+MH00028,Seva Hospital,NGO,Tertiary,General Medicine,441003,True,95
+MH00029,Metro Medical Center,Private,Primary,General Medicine,441002,True,209
+MH00030,Shree Medical Center,Private,Secondary,Oncology,440003,False,89
+MH00031,Arogya PHC,Public,Primary,Cardiology,440003,False,39
+MH00032,City Care Health Institute,Private,Tertiary,General Medicine,444002,True,445
+MH00033,LifeLine Hospital,NGO,Primary,Pediatrics,400008,True,306
+MH00034,City Care Health Institute,Public,Secondary,Oncology,422001,False,114
+MH00035,Jan Kalyan Clinic,Private,Secondary,Pediatrics,431001,False,485
+MH00036,Seva Hospital,Private,Tertiary,Pediatrics,441004,True,269
+MH00037,Shree Clinic,Private,Primary,General Medicine,443002,False,436
+MH00038,Shree Health Institute,NGO,Tertiary,Pediatrics,440003,True,490
+MH00039,LifeLine PHC,Public,Primary,General Medicine,441005,True,377
+MH00040,Jan Kalyan Clinic,NGO,Tertiary,General Medicine,444002,True,57
+MH00041,Metro PHC,Public,Primary,Oncology,400005,False,92
+MH00042,Sunrise Health Institute,NGO,Secondary,Cardiology,400004,True,289
+MH00043,City Care PHC,NGO,Tertiary,Cardiology,400005,False,470
+MH00044,City Care PHC,Public,Tertiary,Pediatrics,400004,False,327
+MH00045,LifeLine Clinic,Public,Primary,General Medicine,441001,False,410
+MH00046,Metro Clinic,Private,Primary,General Medicine,441004,True,449
+MH00047,Sunrise Clinic,Public,Secondary,Cardiology,400008,True,214
+MH00048,Jan Kalyan PHC,Public,Secondary,Pediatrics,440002,False,490
+MH00049,City Care Hospital,Private,Primary,Cardiology,400009,False,186
+MH00050,Jan Kalyan Medical Center,NGO,Tertiary,Cardiology,422001,True,372
+MH00051,Metro Hospital,NGO,Tertiary,Pediatrics,400007,True,495
+MH00052,Jan Kalyan Health Institute,Private,Tertiary,General Medicine,442005,False,177
+MH00053,Metro PHC,NGO,Primary,Oncology,411003,True,325
+MH00054,Shree Medical Center,NGO,Primary,Pediatrics,400007,False,248
+MH00055,Sunrise Medical Center,NGO,Primary,Oncology,400006,False,273
+MH00056,Jan Kalyan Hospital,Public,Tertiary,Cardiology,400007,True,135
+MH00057,Sunrise Health Institute,Public,Secondary,Oncology,431001,False,263
+MH00058,Metro Clinic,Public,Tertiary,General Medicine,400004,True,100
+MH00059,Sunrise Hospital,NGO,Primary,General Medicine,441004,False,351
+MH00060,Jan Kalyan Medical Center,NGO,Tertiary,General Medicine,443004,False,469
+MH00061,LifeLine Medical Center,Private,Secondary,General Medicine,442004,False,330
+MH00062,Arogya PHC,Private,Primary,General Medicine,442003,False,467
+MH00063,Seva Clinic,Public,Primary,Oncology,400005,True,222
+MH00064,Metro PHC,NGO,Secondary,General Medicine,400007,False,473
+MH00065,City Care Health Institute,Private,Secondary,Pediatrics,411002,False,446
+MH00066,Metro Health Institute,NGO,Tertiary,General Medicine,422002,False,122
+MH00067,Shree Medical Center,Private,Primary,Oncology,411003,False,480
+MH00068,LifeLine Health Institute,NGO,Primary,General Medicine,444004,True,52
+MH00069,Metro Clinic,Private,Primary,Pediatrics,411003,False,177
+MH00070,Jan Kalyan Medical Center,Private,Secondary,Pediatrics,400003,True,497
+MH00071,Jan Kalyan Clinic,NGO,Primary,General Medicine,441002,True,112
+MH00072,City Care Health Institute,Public,Primary,Oncology,400004,True,248
+MH00073,Shree PHC,Public,Tertiary,General Medicine,400004,True,169
+MH00074,Seva Health Institute,Public,Secondary,Pediatrics,411003,True,48
+MH00075,Arogya Hospital,NGO,Secondary,General Medicine,444005,True,187
+MH00076,Metro PHC,Public,Tertiary,General Medicine,400001,False,64
+MH00077,Metro PHC,NGO,Secondary,General Medicine,443004,False,325
+MH00078,Sunrise Medical Center,Private,Tertiary,General Medicine,411001,True,152
+MH00079,Sunrise Clinic,Private,Tertiary,Pediatrics,411003,False,445
+MH00080,Jan Kalyan Clinic,Private,Primary,Pediatrics,400009,False,294
+MH00081,City Care Health Institute,Public,Primary,Pediatrics,411004,True,363
+MH00082,Sunrise Medical Center,Private,Primary,Pediatrics,400008,True,166
+MH00083,Jan Kalyan Medical Center,NGO,Tertiary,Pediatrics,440003,False,148
+MH00084,Shree PHC,Public,Primary,Oncology,443001,True,108
+MH00085,Arogya Medical Center,Private,Tertiary,Oncology,440002,True,436
+MH00086,Arogya PHC,Public,Secondary,Oncology,400001,True,150
+MH00087,City Care Hospital,NGO,Secondary,Oncology,400005,False,62
+MH00088,City Care Health Institute,Private,Secondary,Cardiology,411001,True,139
+MH00089,Sunrise Hospital,Public,Secondary,Oncology,422001,True,87
+MH00090,LifeLine Health Institute,Private,Primary,General Medicine,441004,False,320
+MH00091,Arogya Health Institute,Private,Secondary,General Medicine,442005,False,166
+MH00092,City Care Health Institute,NGO,Primary,General Medicine,442002,False,348
+MH00093,Seva Clinic,Public,Primary,Cardiology,400006,False,362
+MH00094,Sunrise PHC,Public,Primary,Oncology,400010,False,46
+MH00095,Arogya PHC,NGO,Tertiary,Pediatrics,400007,True,341
+MH00096,LifeLine PHC,Public,Primary,Oncology,400010,False,234
+MH00097,Seva Medical Center,NGO,Secondary,Oncology,400009,False,234
+MH00098,Seva Health Institute,Public,Secondary,General Medicine,444005,True,127
+MH00099,City Care PHC,NGO,Primary,General Medicine,442001,False,479
+MH00100,Shree Clinic,NGO,Secondary,General Medicine,440001,False,188
+MH00101,Metro PHC,Private,Tertiary,Pediatrics,400006,False,157
+MH00102,Metro Health Institute,Public,Secondary,Pediatrics,400009,False,452
+MH00103,City Care Health Institute,Private,Secondary,Pediatrics,440002,False,330
+MH00104,Sunrise Hospital,Public,Secondary,Pediatrics,400010,False,72
+MH00105,City Care Health Institute,Public,Tertiary,Cardiology,440003,False,57
+MH00106,Arogya Hospital,Private,Primary,Pediatrics,400005,False,270
+MH00107,Shree Medical Center,Private,Secondary,Cardiology,440003,True,481
+MH00108,LifeLine Hospital,Private,Secondary,Pediatrics,440002,True,154
+MH00109,Shree Health Institute,NGO,Tertiary,Pediatrics,400005,False,186
+MH00110,Jan Kalyan Health Institute,NGO,Secondary,General Medicine,411001,True,302
+MH00111,Metro Clinic,Private,Primary,Oncology,440001,False,207
+MH00112,LifeLine Medical Center,Public,Primary,Pediatrics,422001,True,457
+MH00113,Sunrise Hospital,NGO,Secondary,Pediatrics,400005,True,48
+MH00114,Sunrise PHC,Private,Tertiary,Cardiology,431001,False,446
+MH00115,Metro PHC,NGO,Tertiary,General Medicine,444001,True,326
+MH00116,Seva Clinic,NGO,Tertiary,General Medicine,442003,False,60
+MH00117,Seva Medical Center,Public,Tertiary,Cardiology,400001,True,160
+MH00118,Jan Kalyan PHC,Private,Primary,Oncology,411004,True,97
+MH00119,LifeLine Hospital,NGO,Secondary,Pediatrics,400008,True,128
+MH00120,Sunrise PHC,Private,Secondary,General Medicine,411005,True,47
+MH00121,Sunrise PHC,NGO,Secondary,Oncology,411004,False,442
+MH00122,Shree Clinic,Private,Secondary,Oncology,411003,False,368
+MH00123,Shree Hospital,NGO,Secondary,General Medicine,422001,True,476
+MH00124,Sunrise PHC,Public,Tertiary,General Medicine,442003,False,357
+MH00125,LifeLine Hospital,NGO,Tertiary,Cardiology,411005,False,384
+MH00126,LifeLine Hospital,Private,Secondary,General Medicine,442001,False,281
+MH00127,Shree Clinic,Private,Secondary,General Medicine,442005,False,421
+MH00128,Seva Medical Center,Public,Primary,General Medicine,442003,False,443
+MH00129,Jan Kalyan Hospital,Private,Primary,Pediatrics,400004,False,309
+MH00130,Metro PHC,Public,Tertiary,Oncology,400001,False,478
+MH00131,Arogya Hospital,NGO,Secondary,General Medicine,442005,True,81
+MH00132,City Care Hospital,Private,Secondary,General Medicine,400008,True,208
+MH00133,Sunrise PHC,NGO,Tertiary,Pediatrics,440003,True,463
+MH00134,Metro Hospital,Private,Tertiary,Cardiology,400009,False,121
+MH00135,Sunrise Medical Center,Public,Secondary,Oncology,411002,False,41
+MH00136,Metro PHC,Public,Primary,Pediatrics,443005,True,338
+MH00137,City Care Hospital,Private,Primary,General Medicine,444004,True,310
+MH00138,Arogya Clinic,Private,Primary,Cardiology,444005,True,76
+MH00139,Shree Clinic,Public,Tertiary,Cardiology,441005,True,311
+MH00140,Jan Kalyan Hospital,Public,Secondary,Oncology,411004,True,253
+MH00141,Sunrise PHC,NGO,Tertiary,Cardiology,440002,True,382
+MH00142,Shree Medical Center,NGO,Primary,General Medicine,440001,False,361
+MH00143,Seva Medical Center,NGO,Secondary,Pediatrics,400003,True,43
+MH00144,LifeLine PHC,NGO,Tertiary,Pediatrics,411001,False,242
+MH00145,Metro Hospital,NGO,Primary,General Medicine,444003,True,230
+MH00146,Sunrise Clinic,Private,Secondary,General Medicine,443003,True,170
+MH00147,Metro PHC,NGO,Secondary,Oncology,400005,False,44
+MH00148,Seva Hospital,Public,Secondary,General Medicine,411002,True,310
+MH00149,Jan Kalyan Hospital,Private,Secondary,General Medicine,443004,True,157
+MH00150,Shree PHC,Public,Tertiary,Oncology,400005,True,443
+MH00151,Seva PHC,NGO,Secondary,Oncology,400009,False,442
+MH00152,City Care Health Institute,NGO,Tertiary,Pediatrics,400006,False,481
+MH00153,Jan Kalyan PHC,Public,Primary,General Medicine,444004,True,82
+MH00154,City Care Hospital,NGO,Tertiary,Pediatrics,411004,True,199
+MH00155,Shree PHC,NGO,Tertiary,Cardiology,400002,True,355
+MH00156,Seva PHC,Private,Tertiary,Pediatrics,422002,False,120
+MH00157,Seva PHC,Private,Primary,Pediatrics,422001,False,33
+MH00158,Arogya Medical Center,NGO,Primary,General Medicine,400010,True,401
+MH00159,Shree PHC,Private,Primary,Cardiology,411004,False,282
+MH00160,Arogya Health Institute,NGO,Tertiary,General Medicine,441003,True,233
+MH00161,City Care Medical Center,Public,Secondary,Pediatrics,422001,False,158
+MH00162,Seva Medical Center,Public,Secondary,Pediatrics,422002,False,55
+MH00163,Metro Hospital,Public,Secondary,Cardiology,440002,False,391
+MH00164,Jan Kalyan Clinic,Private,Primary,Cardiology,431001,True,473
+MH00165,Jan Kalyan PHC,NGO,Tertiary,Oncology,442003,False,111
+MH00166,LifeLine Health Institute,Public,Tertiary,Pediatrics,431001,False,358
+MH00167,Jan Kalyan PHC,Public,Secondary,Oncology,411005,False,312
+MH00168,City Care PHC,NGO,Primary,Cardiology,411005,False,435
+MH00169,Shree Hospital,NGO,Primary,Pediatrics,440002,True,240
+MH00170,Arogya PHC,NGO,Secondary,Pediatrics,400002,False,375
+MH00171,Seva Health Institute,NGO,Primary,General Medicine,411005,True,196
+MH00172,Jan Kalyan PHC,Private,Secondary,Pediatrics,444005,False,43
+MH00173,Jan Kalyan Hospital,NGO,Tertiary,Oncology,400009,True,180
+MH00174,Seva Health Institute,NGO,Primary,General Medicine,442005,False,76
+MH00175,Seva PHC,NGO,Secondary,General Medicine,411001,True,340
+MH00176,Metro Health Institute,Private,Primary,General Medicine,400006,False,495
+MH00177,Sunrise Clinic,Public,Primary,General Medicine,400010,True,269
+MH00178,City Care PHC,NGO,Primary,Cardiology,400005,True,379
+MH00179,Sunrise Hospital,Private,Secondary,General Medicine,400008,False,395
+MH00180,Sunrise Clinic,NGO,Primary,General Medicine,440001,True,198
+MH00181,Sunrise Medical Center,Private,Secondary,General Medicine,411004,True,420
+MH00182,LifeLine PHC,Public,Tertiary,Oncology,411002,True,374
+MH00183,Seva PHC,Public,Primary,Cardiology,440002,False,56
+MH00184,Arogya Medical Center,Private,Primary,Oncology,411003,True,207
+MH00185,Seva PHC,Public,Primary,General Medicine,400004,False,415
+MH00186,LifeLine Clinic,Public,Secondary,General Medicine,444001,True,398
+MH00187,Sunrise Medical Center,NGO,Primary,General Medicine,441001,True,290
+MH00188,Metro Hospital,Private,Primary,Cardiology,400002,False,42
+MH00189,Seva Medical Center,NGO,Tertiary,Oncology,440002,True,159
+MH00190,Metro Hospital,NGO,Secondary,Cardiology,411004,True,278
+MH00191,Jan Kalyan Hospital,NGO,Tertiary,Oncology,440002,False,457
+MH00192,Sunrise Hospital,NGO,Secondary,General Medicine,442004,False,413
+MH00193,Seva PHC,Public,Tertiary,General Medicine,400004,False,78
+MH00194,City Care PHC,NGO,Secondary,General Medicine,442001,False,366
+MH00195,Sunrise Clinic,Public,Primary,Cardiology,443005,True,32
+MH00196,Arogya Hospital,Private,Secondary,Pediatrics,440003,True,395
+MH00197,Arogya PHC,Private,Primary,General Medicine,443001,False,233
+MH00198,Metro Medical Center,Private,Secondary,General Medicine,444001,False,483
+MH00199,Shree Hospital,NGO,Secondary,General Medicine,422002,True,289
+MH00200,Shree PHC,Public,Primary,Pediatrics,400010,False,95
+MH00201,Sunrise PHC,Private,Primary,General Medicine,443002,False,150
+MH00202,City Care Hospital,NGO,Tertiary,General Medicine,440002,True,497
+MH00203,City Care Clinic,NGO,Tertiary,Oncology,441002,True,408
+MH00204,Jan Kalyan PHC,Private,Tertiary,Oncology,400005,False,200
+MH00205,Sunrise Hospital,NGO,Primary,Pediatrics,411003,False,137
+MH00206,Seva Hospital,NGO,Primary,General Medicine,411003,True,144
+MH00207,Shree Medical Center,Public,Tertiary,Cardiology,440001,True,446
+MH00208,Seva Medical Center,Public,Tertiary,General Medicine,400003,False,351
+MH00209,Jan Kalyan Hospital,NGO,Tertiary,General Medicine,400010,True,416
+MH00210,Jan Kalyan Health Institute,Public,Primary,General Medicine,441005,False,23
+MH00211,Jan Kalyan Health Institute,NGO,Secondary,Cardiology,440003,True,43
+MH00212,Shree Medical Center,NGO,Tertiary,General Medicine,411004,True,74
+MH00213,Jan Kalyan Hospital,Private,Secondary,Cardiology,411002,True,403
+MH00214,LifeLine Medical Center,NGO,Primary,General Medicine,444002,True,92
+MH00215,Jan Kalyan Clinic,Private,Tertiary,General Medicine,441003,False,74
+MH00216,Shree Health Institute,NGO,Primary,Oncology,400006,True,97
+MH00217,Jan Kalyan Health Institute,Public,Primary,General Medicine,431001,False,343
+MH00218,Arogya Health Institute,Private,Tertiary,General Medicine,440001,False,338
+MH00219,Shree Medical Center,Public,Tertiary,Cardiology,411005,True,90
+MH00220,Sunrise Medical Center,Private,Secondary,Cardiology,422002,False,385
+MH00221,Jan Kalyan Medical Center,Public,Secondary,Pediatrics,400004,False,72
+MH00222,Shree Medical Center,Public,Primary,General Medicine,400010,False,137
+MH00223,LifeLine PHC,NGO,Tertiary,Pediatrics,400006,False,265
+MH00224,Shree Medical Center,Public,Primary,General Medicine,444002,True,120
+MH00225,Jan Kalyan Hospital,Public,Secondary,Oncology,431001,False,284
+MH00226,City Care Hospital,Private,Primary,General Medicine,443002,False,33
+MH00227,Metro Hospital,NGO,Tertiary,Pediatrics,440003,False,268
+MH00228,Sunrise Health Institute,Private,Tertiary,Cardiology,400004,True,211
+MH00229,Jan Kalyan PHC,NGO,Secondary,General Medicine,442002,False,266
+MH00230,City Care Hospital,Public,Primary,General Medicine,444001,True,320
+MH00231,LifeLine PHC,NGO,Secondary,Oncology,422002,False,313
+MH00232,Jan Kalyan Health Institute,NGO,Tertiary,Pediatrics,422001,True,198
+MH00233,Jan Kalyan Hospital,Private,Tertiary,Cardiology,431001,False,145
+MH00234,Arogya Hospital,NGO,Secondary,Oncology,431001,False,85
+MH00235,Arogya Hospital,NGO,Tertiary,Pediatrics,400001,False,87
+MH00236,Metro Clinic,Private,Tertiary,General Medicine,444001,True,371
+MH00237,LifeLine Health Institute,Public,Tertiary,Oncology,440001,False,499
+MH00238,LifeLine Medical Center,NGO,Secondary,General Medicine,431001,False,322
+MH00239,Sunrise Clinic,Public,Secondary,General Medicine,400008,False,404
+MH00240,Shree Clinic,NGO,Tertiary,Pediatrics,440001,False,157
+MH00241,Seva Health Institute,NGO,Tertiary,General Medicine,411003,True,158
+MH00242,City Care PHC,NGO,Primary,Oncology,411005,False,119
+MH00243,Arogya Health Institute,Private,Tertiary,Cardiology,400005,True,134
+MH00244,City Care Health Institute,Public,Tertiary,Pediatrics,400004,False,61
+MH00245,LifeLine Hospital,NGO,Primary,Pediatrics,440001,True,397
+MH00246,Shree PHC,Private,Tertiary,Oncology,400003,True,283
+MH00247,City Care Clinic,Private,Primary,General Medicine,441002,False,413
+MH00248,Sunrise Clinic,NGO,Secondary,General Medicine,441001,True,485
+MH00249,Jan Kalyan PHC,Private,Tertiary,General Medicine,440001,True,445
+MH00250,Sunrise PHC,Public,Primary,Oncology,411005,True,17
+MH00251,Jan Kalyan PHC,NGO,Tertiary,General Medicine,442001,False,433
+MH00252,Metro Health Institute,Private,Primary,Cardiology,400004,True,254
+MH00253,Jan Kalyan Clinic,Public,Secondary,General Medicine,411005,False,164
+MH00254,City Care PHC,NGO,Secondary,Oncology,400002,False,167
+MH00255,LifeLine Medical Center,NGO,Tertiary,General Medicine,442005,False,198
+MH00256,Arogya Clinic,Public,Secondary,Pediatrics,422002,False,397
+MH00257,Arogya Clinic,NGO,Tertiary,General Medicine,441003,False,49
+MH00258,Seva Hospital,NGO,Tertiary,Cardiology,440003,False,447
+MH00259,Sunrise Hospital,NGO,Primary,Pediatrics,444001,False,424
+MH00260,City Care Medical Center,Public,Tertiary,Cardiology,422001,False,354
+MH00261,Shree Hospital,Private,Secondary,General Medicine,442002,True,226
+MH00262,Jan Kalyan Hospital,NGO,Primary,General Medicine,441003,False,26
+MH00263,Shree Medical Center,Public,Primary,General Medicine,443004,False,239
+MH00264,Metro Medical Center,Public,Tertiary,Oncology,444003,False,70
+MH00265,LifeLine Health Institute,Private,Tertiary,General Medicine,400008,True,162
+MH00266,Sunrise Health Institute,Private,Tertiary,Cardiology,400008,False,89
+MH00267,Shree Clinic,NGO,Primary,Oncology,411004,True,133
+MH00268,Arogya Hospital,Public,Tertiary,Oncology,422002,True,135
+MH00269,City Care Medical Center,Private,Primary,Cardiology,400002,False,129
+MH00270,Jan Kalyan Health Institute,NGO,Tertiary,General Medicine,442003,True,348
+MH00271,Arogya Medical Center,Private,Secondary,General Medicine,422001,True,330
+MH00272,Metro Health Institute,Private,Primary,General Medicine,443003,False,366
+MH00273,Metro Medical Center,Public,Secondary,Pediatrics,440003,True,163
+MH00274,LifeLine Medical Center,Public,Tertiary,Oncology,411004,True,208
+MH00275,Arogya PHC,Public,Secondary,General Medicine,411005,True,284
+MH00276,Arogya Hospital,Private,Secondary,Cardiology,422002,True,106
+MH00277,Arogya Medical Center,Public,Secondary,Cardiology,400001,True,389
+MH00278,Seva Medical Center,Public,Tertiary,Pediatrics,400007,True,292
+MH00279,Jan Kalyan PHC,Private,Secondary,Pediatrics,411002,False,272
+MH00280,Sunrise Medical Center,Public,Tertiary,General Medicine,411001,False,170
+MH00281,Metro Hospital,NGO,Primary,General Medicine,441001,False,161
+MH00282,LifeLine Clinic,Private,Primary,Pediatrics,400008,False,141
+MH00283,Sunrise Medical Center,Private,Primary,General Medicine,443002,False,104
+MH00284,City Care Health Institute,Public,Primary,General Medicine,441002,False,80
+MH00285,Arogya Hospital,NGO,Primary,Pediatrics,440002,True,326
+MH00286,Sunrise Medical Center,Public,Primary,Cardiology,411004,False,284
+MH00287,Shree Hospital,NGO,Tertiary,Cardiology,400006,True,278
+MH00288,LifeLine Clinic,Public,Tertiary,Pediatrics,411002,False,50
+MH00289,Jan Kalyan Medical Center,Private,Tertiary,Pediatrics,400008,True,344
+MH00290,City Care Hospital,Private,Secondary,Cardiology,440001,True,369
+MH00291,LifeLine Hospital,Private,Secondary,Oncology,411001,True,468
+MH00292,City Care Clinic,Public,Tertiary,General Medicine,444001,True,360
+MH00293,Shree Health Institute,NGO,Tertiary,Cardiology,411001,True,310
+MH00294,LifeLine Medical Center,Public,Secondary,Oncology,400008,False,356
+MH00295,Jan Kalyan Medical Center,NGO,Primary,General Medicine,441003,False,37
+MH00296,Seva Medical Center,Public,Primary,General Medicine,422002,False,406
+MH00297,Jan Kalyan Hospital,NGO,Secondary,General Medicine,443005,False,293
+MH00298,Metro Medical Center,Public,Tertiary,Cardiology,411003,False,418
+MH00299,Arogya Hospital,Public,Secondary,Cardiology,431001,False,172
+MH00300,Jan Kalyan Hospital,Public,Primary,General Medicine,443005,False,62
+MH00301,LifeLine Hospital,Public,Secondary,Oncology,440003,True,23
+MH00302,Seva PHC,NGO,Primary,General Medicine,411001,True,159
+MH00303,Metro Medical Center,Public,Tertiary,General Medicine,442003,True,360
+MH00304,Metro Clinic,Public,Secondary,Cardiology,440001,True,232
+MH00305,Shree Medical Center,Private,Secondary,General Medicine,443002,True,379
+MH00306,Sunrise Health Institute,NGO,Primary,Pediatrics,400005,False,180
+MH00307,Metro PHC,Private,Secondary,General Medicine,431001,True,163
+MH00308,Jan Kalyan Health Institute,NGO,Primary,General Medicine,400006,False,159
+MH00309,Sunrise Health Institute,Public,Secondary,Pediatrics,411003,True,313
+MH00310,LifeLine Health Institute,Public,Tertiary,Pediatrics,400007,False,435
+MH00311,Seva Medical Center,NGO,Secondary,Cardiology,400010,True,376
+MH00312,Metro Medical Center,Public,Secondary,General Medicine,444001,False,288
+MH00313,City Care PHC,NGO,Tertiary,Cardiology,400003,True,346
+MH00314,Jan Kalyan Clinic,NGO,Tertiary,Oncology,431001,False,395
+MH00315,Jan Kalyan Medical Center,Public,Primary,Oncology,400008,True,238
+MH00316,Jan Kalyan Medical Center,Private,Tertiary,Cardiology,440002,True,257
+MH00317,Seva PHC,Private,Primary,Pediatrics,400005,False,243
+MH00318,Arogya Health Institute,Private,Secondary,Oncology,411005,False,173
+MH00319,Seva PHC,Public,Tertiary,Oncology,411001,True,486
+MH00320,Arogya Health Institute,Public,Tertiary,Pediatrics,440003,False,128
+MH00321,Metro Clinic,Public,Tertiary,Cardiology,411003,True,240
+MH00322,Metro Medical Center,Public,Tertiary,General Medicine,400009,True,305
+MH00323,Seva Health Institute,Public,Secondary,Cardiology,411005,False,280
+MH00324,Jan Kalyan Health Institute,Private,Tertiary,Pediatrics,400004,False,326
+MH00325,LifeLine PHC,NGO,Tertiary,Pediatrics,400005,True,166
+MH00326,Seva Clinic,Private,Tertiary,Pediatrics,411003,True,304
+MH00327,Metro Medical Center,Public,Secondary,General Medicine,431001,True,294
+MH00328,LifeLine Medical Center,Private,Primary,Oncology,411005,False,497
+MH00329,City Care Medical Center,Public,Primary,General Medicine,444003,False,219
+MH00330,Sunrise Medical Center,NGO,Secondary,Oncology,400003,True,159
+MH00331,City Care PHC,Public,Tertiary,Oncology,411005,False,291
+MH00332,Seva Health Institute,Public,Secondary,General Medicine,443002,True,399
+MH00333,Sunrise Health Institute,Public,Secondary,General Medicine,431001,False,457
+MH00334,City Care Medical Center,Private,Secondary,General Medicine,441003,True,407
+MH00335,Arogya Clinic,NGO,Tertiary,Oncology,422002,True,325
+MH00336,LifeLine Clinic,Public,Primary,Pediatrics,440003,True,175
+MH00337,Shree PHC,NGO,Secondary,General Medicine,444002,True,79
+MH00338,Metro Hospital,Private,Tertiary,Cardiology,400005,False,434
+MH00339,Arogya Medical Center,Private,Primary,Oncology,400009,False,241
+MH00340,Seva Hospital,Private,Tertiary,General Medicine,443002,False,177
+MH00341,City Care Hospital,NGO,Secondary,General Medicine,411002,False,121
+MH00342,Metro Clinic,Private,Secondary,Pediatrics,400010,True,299
+MH00343,Sunrise PHC,NGO,Primary,General Medicine,431001,False,18
+MH00344,Seva Clinic,Private,Secondary,Cardiology,411004,True,461
+MH00345,Shree Clinic,Private,Primary,Cardiology,400009,True,36
+MH00346,Metro PHC,NGO,Tertiary,General Medicine,443004,True,10
+MH00347,Arogya Medical Center,Public,Primary,Oncology,440002,True,14
+MH00348,Jan Kalyan Hospital,Private,Tertiary,Cardiology,400003,True,384
+MH00349,Seva Hospital,Private,Secondary,General Medicine,441005,True,338
+MH00350,LifeLine Hospital,NGO,Tertiary,Cardiology,431001,False,379
+MH00351,Arogya Clinic,Private,Tertiary,Cardiology,400007,True,81
+MH00352,Seva Health Institute,NGO,Secondary,Pediatrics,411004,True,136
+MH00353,Shree Hospital,Public,Tertiary,Pediatrics,422002,True,444
+MH00354,Shree Clinic,NGO,Tertiary,Pediatrics,411003,True,411
+MH00355,Arogya Medical Center,Private,Primary,Oncology,431001,True,194
+MH00356,Jan Kalyan Clinic,Private,Tertiary,Oncology,440003,False,498
+MH00357,Seva Hospital,NGO,Primary,Cardiology,400007,True,495
+MH00358,Metro Health Institute,Private,Tertiary,General Medicine,443004,False,52
+MH00359,LifeLine PHC,Public,Secondary,General Medicine,400007,True,284
+MH00360,Jan Kalyan Medical Center,NGO,Tertiary,General Medicine,441003,False,383
+MH00361,Arogya Hospital,Public,Primary,General Medicine,441004,True,168
+MH00362,LifeLine Hospital,Public,Tertiary,Cardiology,400001,False,277
+MH00363,Shree Clinic,Private,Primary,General Medicine,442004,True,404
+MH00364,City Care PHC,Private,Secondary,Oncology,400009,True,264
+MH00365,Sunrise Health Institute,Private,Primary,Cardiology,422001,True,140
+MH00366,Seva Health Institute,NGO,Tertiary,Cardiology,440002,True,135
+MH00367,City Care Medical Center,Private,Secondary,General Medicine,442001,True,293
+MH00368,Metro Clinic,Private,Primary,Pediatrics,411001,True,302
+MH00369,Jan Kalyan Hospital,NGO,Tertiary,General Medicine,442001,True,498
+MH00370,Metro Hospital,Private,Secondary,General Medicine,442005,False,14
+MH00371,Jan Kalyan Clinic,Private,Tertiary,General Medicine,444005,False,312
+MH00372,Sunrise Clinic,NGO,Tertiary,General Medicine,442003,False,22
+MH00373,Arogya Health Institute,Private,Tertiary,General Medicine,441001,True,398
+MH00374,Metro PHC,Public,Primary,Pediatrics,400008,True,82
+MH00375,Shree Hospital,Public,Primary,General Medicine,444002,False,244
+MH00376,Seva Health Institute,Public,Tertiary,Cardiology,411003,True,232
+MH00377,LifeLine Clinic,Private,Secondary,General Medicine,443003,False,172
+MH00378,Sunrise PHC,Public,Primary,General Medicine,441005,True,89
+MH00379,Seva Clinic,Private,Secondary,Oncology,400004,True,241
+MH00380,Shree Medical Center,Private,Primary,General Medicine,400010,True,120
+MH00381,Jan Kalyan Clinic,Public,Tertiary,Pediatrics,411002,True,356
+MH00382,Shree PHC,Public,Primary,General Medicine,443005,True,58
+MH00383,Sunrise Hospital,Public,Primary,Cardiology,400008,False,200
+MH00384,Seva Health Institute,NGO,Secondary,Cardiology,441003,True,111
+MH00385,Sunrise Clinic,Public,Secondary,Cardiology,411005,False,430
+MH00386,Metro Medical Center,Public,Secondary,Pediatrics,400006,True,150
+MH00387,Shree Medical Center,Public,Primary,Cardiology,422002,False,265
+MH00388,Metro Health Institute,Private,Primary,Cardiology,411003,True,339
+MH00389,Arogya Health Institute,Public,Secondary,General Medicine,443002,False,186
+MH00390,Jan Kalyan Medical Center,Private,Primary,Cardiology,422002,False,39
+MH00391,Sunrise Health Institute,Private,Tertiary,Oncology,442001,True,146
+MH00392,City Care Clinic,NGO,Secondary,Cardiology,400006,False,422
+MH00393,Jan Kalyan Health Institute,Public,Tertiary,General Medicine,444004,True,438
+MH00394,Sunrise Health Institute,Private,Primary,Cardiology,400003,True,20
+MH00395,Sunrise Hospital,Private,Tertiary,Pediatrics,400005,True,480
+MH00396,Jan Kalyan Hospital,Public,Primary,General Medicine,400005,False,47
+MH00397,Jan Kalyan Medical Center,NGO,Primary,Cardiology,411001,True,384
+MH00398,Metro Medical Center,NGO,Secondary,Oncology,440003,False,124
+MH00399,LifeLine Medical Center,Private,Tertiary,Cardiology,400005,True,495
+MH00400,Metro Health Institute,Public,Primary,Cardiology,422002,True,489
+MH00401,Sunrise Clinic,Private,Tertiary,General Medicine,411002,True,335
+MH00402,Seva PHC,Private,Primary,Oncology,400008,False,141
+MH00403,Seva Hospital,Public,Secondary,General Medicine,411004,False,262
+MH00404,Metro PHC,NGO,Secondary,General Medicine,440001,True,93
+MH00405,Sunrise Hospital,Public,Secondary,General Medicine,400009,True,185
+MH00406,LifeLine Medical Center,Public,Tertiary,Pediatrics,400003,False,370
+MH00407,City Care Medical Center,NGO,Primary,Cardiology,411004,True,179
+MH00408,Arogya Clinic,Private,Tertiary,Pediatrics,440003,False,162
+MH00409,Arogya Hospital,Public,Secondary,Cardiology,440001,False,11
+MH00410,Metro Hospital,Private,Tertiary,Cardiology,440001,True,115
+MH00411,LifeLine PHC,Public,Secondary,General Medicine,442005,False,260
+MH00412,Shree Hospital,NGO,Tertiary,General Medicine,411002,False,105
+MH00413,Sunrise Hospital,Private,Secondary,General Medicine,400008,True,87
+MH00414,Seva Hospital,NGO,Secondary,General Medicine,443004,True,293
+MH00415,City Care Medical Center,NGO,Secondary,General Medicine,444001,True,253
+MH00416,Shree Hospital,Private,Tertiary,General Medicine,422001,True,71
+MH00417,Sunrise Clinic,Public,Primary,Cardiology,441005,True,359
+MH00418,Metro Clinic,NGO,Primary,General Medicine,442004,True,54
+MH00419,Metro Health Institute,Private,Tertiary,Oncology,400009,True,412
+MH00420,Metro Hospital,Private,Primary,Oncology,422001,True,483
+MH00421,Seva Health Institute,Public,Secondary,General Medicine,443002,False,206
+MH00422,Sunrise Health Institute,NGO,Secondary,Pediatrics,400009,False,29
+MH00423,Metro PHC,NGO,Primary,General Medicine,440001,False,20
+MH00424,Jan Kalyan PHC,Private,Secondary,General Medicine,441004,True,78
+MH00425,Shree Medical Center,Private,Secondary,General Medicine,444005,True,236
+MH00426,Arogya Medical Center,NGO,Secondary,General Medicine,443002,True,43
+MH00427,Shree Health Institute,Private,Primary,General Medicine,444002,True,98
+MH00428,Arogya Clinic,Public,Primary,General Medicine,400002,True,150
+MH00429,Jan Kalyan Medical Center,NGO,Secondary,Oncology,400004,True,200
+MH00430,Sunrise Health Institute,Private,Primary,General Medicine,444001,False,186
+MH00431,LifeLine PHC,NGO,Tertiary,Pediatrics,400001,True,447
+MH00432,Arogya Clinic,NGO,Primary,Oncology,400009,True,452
+MH00433,City Care Medical Center,Public,Tertiary,Cardiology,400001,False,374
+MH00434,Shree Medical Center,Private,Secondary,Pediatrics,400007,False,309
+MH00435,Seva Hospital,NGO,Tertiary,General Medicine,443002,False,162
+MH00436,Seva Medical Center,Public,Secondary,General Medicine,443001,False,345
+MH00437,Shree Clinic,Public,Tertiary,General Medicine,441002,False,348
+MH00438,Jan Kalyan Clinic,NGO,Primary,Pediatrics,400010,False,217
+MH00439,Metro Hospital,NGO,Tertiary,General Medicine,442002,True,361
+MH00440,Sunrise PHC,NGO,Secondary,General Medicine,444003,True,251
+MH00441,LifeLine PHC,NGO,Tertiary,General Medicine,442001,False,345
+MH00442,Seva Clinic,Private,Primary,General Medicine,442005,False,200
+MH00443,Shree Health Institute,Private,Secondary,Pediatrics,444001,True,251
+MH00444,Arogya Health Institute,Public,Tertiary,Pediatrics,400010,True,80
+MH00445,Arogya PHC,Private,Tertiary,Oncology,443005,True,408
+MH00446,Seva Medical Center,Private,Tertiary,General Medicine,443001,True,241
+MH00447,Shree Clinic,Public,Tertiary,General Medicine,444001,True,76
+MH00448,Metro Medical Center,Private,Secondary,Cardiology,443003,True,384
+MH00449,Jan Kalyan Hospital,Private,Tertiary,Oncology,400001,True,125
+MH00450,Jan Kalyan PHC,Public,Primary,Pediatrics,422001,True,431
+MH00451,City Care PHC,Private,Secondary,General Medicine,444005,False,464
+MH00452,LifeLine PHC,Private,Secondary,General Medicine,442001,False,19
+MH00453,Arogya Clinic,NGO,Primary,Oncology,400001,True,73
+MH00454,Jan Kalyan Hospital,Private,Tertiary,Oncology,440003,True,348
+MH00455,Seva Hospital,Public,Tertiary,Pediatrics,411005,False,252
+MH00456,LifeLine Clinic,NGO,Tertiary,Pediatrics,400010,True,349
+MH00457,Shree Health Institute,NGO,Tertiary,Oncology,400004,True,154
+MH00458,Seva Hospital,Private,Primary,General Medicine,400009,True,193
+MH00459,Metro PHC,Public,Primary,Oncology,400007,False,179
+MH00460,Arogya Hospital,Public,Tertiary,General Medicine,400004,False,86
+MH00461,Seva Health Institute,Public,Tertiary,General Medicine,442004,False,161
+MH00462,Shree Medical Center,Public,Primary,General Medicine,441002,False,420
+MH00463,Jan Kalyan Medical Center,NGO,Primary,Cardiology,400002,True,349
+MH00464,LifeLine PHC,Private,Secondary,General Medicine,442004,True,200
+MH00465,Jan Kalyan Clinic,Public,Secondary,Pediatrics,411005,False,363
+MH00466,Sunrise Medical Center,NGO,Primary,General Medicine,400002,True,63
+MH00467,Metro Health Institute,Private,Tertiary,Oncology,400006,False,323
+MH00468,City Care Clinic,Private,Secondary,Pediatrics,411004,True,143
+MH00469,Jan Kalyan Hospital,NGO,Tertiary,Oncology,422001,True,499
+MH00470,Jan Kalyan Health Institute,NGO,Tertiary,General Medicine,441004,True,256
+MH00471,Jan Kalyan Medical Center,Public,Tertiary,Pediatrics,444005,True,268
+MH00472,Sunrise Medical Center,Public,Primary,General Medicine,443001,False,35
+MH00473,Arogya Health Institute,NGO,Secondary,Cardiology,400008,False,420
+MH00474,Sunrise Hospital,Private,Secondary,Oncology,440001,True,62
+MH00475,Metro Medical Center,Public,Tertiary,General Medicine,400003,False,465
+MH00476,Arogya Medical Center,Private,Secondary,General Medicine,442003,False,296
+MH00477,Sunrise PHC,NGO,Secondary,Cardiology,400008,False,434
+MH00478,Shree Health Institute,NGO,Secondary,General Medicine,441002,False,81
+MH00479,Metro Hospital,Private,Tertiary,General Medicine,400004,False,120
+MH00480,Sunrise Clinic,NGO,Secondary,Cardiology,411004,True,405
+MH00481,Sunrise Medical Center,NGO,Tertiary,General Medicine,441005,True,281
+MH00482,City Care Health Institute,Private,Tertiary,General Medicine,440002,True,364
+MH00483,LifeLine Clinic,Public,Secondary,General Medicine,422002,False,224
+MH00484,Arogya PHC,Private,Secondary,General Medicine,443005,True,221
+MH00485,Shree Health Institute,Private,Tertiary,General Medicine,444003,True,117
+MH00486,Shree PHC,NGO,Primary,General Medicine,442001,False,373
+MH00487,Seva PHC,NGO,Secondary,Oncology,411004,False,459
+MH00488,Metro Hospital,NGO,Primary,Cardiology,400005,True,112
+MH00489,Shree Clinic,Private,Tertiary,Oncology,400002,False,114
+MH00490,City Care PHC,Private,Primary,General Medicine,440003,False,131
+MH00491,Shree Hospital,Private,Secondary,General Medicine,411001,True,16
+MH00492,Shree Clinic,NGO,Secondary,General Medicine,443002,True,407
+MH00493,Arogya PHC,Private,Primary,General Medicine,441003,True,386
+MH00494,Seva Medical Center,Public,Secondary,Cardiology,400009,False,12
+MH00495,Jan Kalyan Medical Center,NGO,Primary,Oncology,411001,False,261
+MH00496,Jan Kalyan Hospital,NGO,Secondary,Oncology,400006,True,222
+MH00497,Metro Hospital,Private,Primary,General Medicine,443001,False,121
+MH00498,Sunrise Health Institute,NGO,Primary,Pediatrics,411002,True,500
+MH00499,City Care PHC,Private,Primary,Oncology,440003,True,476
+MH00500,Jan Kalyan Health Institute,NGO,Secondary,General Medicine,400010,True,174
+MH00501,Seva Hospital,Public,Tertiary,Cardiology,431001,True,452
+MH00502,Metro Hospital,Public,Tertiary,General Medicine,443004,True,392
+MH00503,LifeLine Hospital,Private,Tertiary,Cardiology,400003,True,416
+MH00504,Shree Health Institute,Public,Tertiary,General Medicine,442004,False,332
+MH00505,Metro Medical Center,Private,Primary,Oncology,400004,True,397
+MH00506,City Care Hospital,Private,Tertiary,Oncology,400010,False,401
+MH00507,Sunrise Medical Center,Private,Tertiary,Oncology,400006,True,392
+MH00508,Metro Health Institute,Private,Tertiary,Pediatrics,431001,True,293
+MH00509,LifeLine Hospital,Public,Primary,Oncology,411003,True,166
+MH00510,Arogya PHC,Public,Secondary,Oncology,444002,True,123
+MH00511,Shree Clinic,Public,Primary,General Medicine,422001,False,340
+MH00512,Seva PHC,NGO,Primary,Oncology,400007,False,497
+MH00513,Jan Kalyan PHC,Public,Tertiary,Pediatrics,400004,True,470
+MH00514,Arogya PHC,Private,Secondary,Oncology,400010,True,299
+MH00515,Jan Kalyan PHC,Private,Primary,General Medicine,400008,False,151
+MH00516,Jan Kalyan Clinic,NGO,Tertiary,Pediatrics,440001,False,406
+MH00517,Shree Medical Center,NGO,Primary,Cardiology,422002,False,449
+MH00518,LifeLine Health Institute,Public,Secondary,General Medicine,441003,True,444
+MH00519,City Care Health Institute,NGO,Secondary,General Medicine,442002,False,288
+MH00520,Sunrise Clinic,Private,Secondary,Oncology,422001,False,78
+MH00521,Sunrise Health Institute,NGO,Primary,Cardiology,440002,True,444
+MH00522,LifeLine Health Institute,Public,Secondary,General Medicine,422001,True,386
+MH00523,Sunrise PHC,Public,Primary,Pediatrics,442003,False,129
+MH00524,City Care Clinic,NGO,Secondary,General Medicine,411005,True,342
+MH00525,Jan Kalyan Hospital,NGO,Tertiary,General Medicine,400009,False,306
+MH00526,LifeLine Medical Center,NGO,Secondary,General Medicine,431001,True,274
+MH00527,Shree Medical Center,Public,Tertiary,Pediatrics,411002,False,464
+MH00528,City Care Health Institute,Public,Secondary,Oncology,400003,False,118
+MH00529,LifeLine Clinic,Public,Secondary,Oncology,400004,False,425
+MH00530,Jan Kalyan Hospital,Private,Tertiary,Oncology,400007,False,21
+MH00531,Arogya Hospital,Public,Tertiary,Oncology,400005,True,466
+MH00532,LifeLine Hospital,Public,Secondary,General Medicine,444002,True,459
+MH00533,Shree Hospital,Public,Secondary,General Medicine,440001,True,122
+MH00534,Metro Health Institute,Public,Tertiary,General Medicine,442001,False,95
+MH00535,Jan Kalyan Medical Center,NGO,Tertiary,Pediatrics,411003,True,18
+MH00536,Arogya Health Institute,NGO,Tertiary,Oncology,400005,True,253
+MH00537,City Care Health Institute,NGO,Primary,General Medicine,400005,True,469
+MH00538,Metro Health Institute,Private,Secondary,General Medicine,444002,False,414
+MH00539,Metro PHC,NGO,Tertiary,Pediatrics,444004,True,140
+MH00540,Sunrise Clinic,Public,Secondary,Pediatrics,440003,True,12
+MH00541,City Care Health Institute,NGO,Primary,Oncology,411003,False,219
+MH00542,Jan Kalyan Hospital,Public,Secondary,Pediatrics,400009,False,299
+MH00543,Jan Kalyan Health Institute,Private,Tertiary,Pediatrics,400007,False,101
+MH00544,Jan Kalyan Health Institute,NGO,Secondary,Oncology,400010,False,386
+MH00545,LifeLine Hospital,NGO,Primary,Cardiology,400006,False,412
+MH00546,Jan Kalyan Health Institute,NGO,Tertiary,Cardiology,400002,True,421
+MH00547,Seva Clinic,Private,Tertiary,Pediatrics,400003,False,50
+MH00548,City Care Medical Center,Private,Tertiary,Oncology,400010,True,494
+MH00549,LifeLine Medical Center,Private,Primary,Pediatrics,440002,True,411
+MH00550,Arogya Health Institute,Public,Tertiary,Oncology,400008,True,54
+MH00551,Shree Medical Center,Private,Tertiary,Cardiology,422001,True,387
+MH00552,Seva Hospital,NGO,Secondary,General Medicine,444003,False,187
+MH00553,Shree Clinic,NGO,Primary,Oncology,411003,False,99
+MH00554,Metro Health Institute,Public,Tertiary,Pediatrics,400010,True,421
+MH00555,Shree Health Institute,NGO,Secondary,Oncology,411003,True,397
+MH00556,Jan Kalyan Medical Center,NGO,Secondary,General Medicine,441001,False,44
+MH00557,Metro Clinic,NGO,Tertiary,Pediatrics,411001,False,274
+MH00558,City Care PHC,Public,Secondary,Cardiology,411001,True,253
+MH00559,Jan Kalyan PHC,Public,Tertiary,Pediatrics,400007,True,130
+MH00560,Arogya PHC,Public,Primary,General Medicine,400008,False,89
+MH00561,Seva Hospital,Public,Tertiary,General Medicine,444001,True,444
+MH00562,Sunrise PHC,NGO,Secondary,General Medicine,422001,False,103
+MH00563,Shree Medical Center,Public,Tertiary,General Medicine,440002,False,491
+MH00564,City Care Health Institute,Private,Secondary,General Medicine,442001,True,367
+MH00565,Sunrise PHC,NGO,Primary,Pediatrics,400007,True,176
+MH00566,Jan Kalyan Health Institute,Private,Primary,Pediatrics,400008,False,197
+MH00567,LifeLine Medical Center,Private,Primary,Pediatrics,411002,False,153
+MH00568,Sunrise Clinic,NGO,Primary,General Medicine,442003,False,421
+MH00569,Arogya Health Institute,Private,Secondary,Pediatrics,400005,True,100
+MH00570,Metro Medical Center,Public,Tertiary,General Medicine,411001,False,138
+MH00571,City Care Medical Center,Public,Tertiary,General Medicine,400007,False,439
+MH00572,Seva Medical Center,NGO,Secondary,Oncology,411002,False,186
+MH00573,City Care Medical Center,Public,Secondary,General Medicine,444005,True,409
+MH00574,Shree PHC,Private,Tertiary,General Medicine,411005,False,324
+MH00575,Shree Medical Center,NGO,Primary,General Medicine,443001,False,444
+MH00576,Seva Hospital,Public,Secondary,Oncology,411001,False,319
+MH00577,Metro PHC,Private,Secondary,General Medicine,444002,False,95
+MH00578,LifeLine Hospital,Public,Tertiary,General Medicine,400009,True,117
+MH00579,LifeLine Medical Center,Public,Primary,Oncology,440001,True,404
+MH00580,Metro Health Institute,Public,Primary,Cardiology,400005,False,168
+MH00581,Arogya Clinic,NGO,Secondary,Cardiology,400005,True,24
+MH00582,City Care PHC,Private,Secondary,General Medicine,440003,False,79
+MH00583,LifeLine Health Institute,NGO,Secondary,General Medicine,431001,False,278
+MH00584,Shree PHC,Private,Tertiary,Pediatrics,400003,False,221
+MH00585,Shree Clinic,Private,Primary,Pediatrics,400005,False,283
+MH00586,City Care Medical Center,Private,Secondary,General Medicine,411004,True,417
+MH00587,City Care Health Institute,Private,Primary,Pediatrics,440003,True,93
+MH00588,Metro Medical Center,Public,Secondary,Cardiology,431001,False,155
+MH00589,Shree Medical Center,Public,Primary,Cardiology,400010,False,326
+MH00590,Sunrise PHC,NGO,Tertiary,Cardiology,411001,True,283
+MH00591,City Care Clinic,Public,Secondary,Oncology,411005,True,56
+MH00592,LifeLine Hospital,Private,Primary,General Medicine,400010,False,200
+MH00593,Sunrise Hospital,Private,Primary,Pediatrics,441005,False,46
+MH00594,Sunrise Clinic,Public,Secondary,Oncology,441001,True,207
+MH00595,Sunrise Clinic,NGO,Primary,Oncology,400004,True,252
+MH00596,Metro PHC,Private,Primary,Oncology,400002,True,139
+MH00597,Sunrise PHC,Public,Secondary,General Medicine,442002,True,334
+MH00598,Metro PHC,Public,Primary,Oncology,444004,True,14
+MH00599,City Care Health Institute,NGO,Secondary,Pediatrics,400005,True,137
+MH00600,LifeLine Medical Center,Public,Tertiary,Cardiology,431001,False,340
+MH00601,LifeLine Health Institute,Public,Primary,General Medicine,411001,False,422
+MH00602,Sunrise Clinic,Public,Tertiary,Pediatrics,400005,True,258
+MH00603,Sunrise Health Institute,Private,Tertiary,Oncology,400007,False,175
+MH00604,Sunrise PHC,NGO,Tertiary,Cardiology,440002,False,429
+MH00605,Shree Health Institute,Private,Secondary,Oncology,431001,True,462
+MH00606,City Care Health Institute,Private,Tertiary,Oncology,400003,False,107
+MH00607,Sunrise Health Institute,Public,Tertiary,Oncology,411004,True,59
+MH00608,Seva Hospital,Public,Primary,Oncology,442002,True,60
+MH00609,City Care Health Institute,NGO,Secondary,Oncology,440002,False,35
+MH00610,Jan Kalyan Clinic,NGO,Tertiary,Oncology,400007,True,249
+MH00611,City Care PHC,NGO,Tertiary,General Medicine,443004,True,431
+MH00612,Shree Health Institute,Public,Tertiary,Cardiology,400010,True,275
+MH00613,Seva Hospital,NGO,Primary,Cardiology,400007,True,301
+MH00614,LifeLine Health Institute,NGO,Tertiary,General Medicine,400004,False,355
+MH00615,Sunrise Medical Center,Public,Primary,General Medicine,444003,False,346
+MH00616,LifeLine Health Institute,NGO,Secondary,General Medicine,443001,False,442
+MH00617,Jan Kalyan Medical Center,NGO,Secondary,General Medicine,443001,True,202
+MH00618,Shree PHC,Private,Secondary,General Medicine,441001,False,315
+MH00619,City Care Health Institute,Public,Secondary,Cardiology,400008,False,21
+MH00620,Shree Health Institute,NGO,Tertiary,Cardiology,422001,True,245
+MH00621,Jan Kalyan Clinic,Public,Secondary,Cardiology,422001,False,425
+MH00622,Shree Hospital,NGO,Secondary,Oncology,400007,False,415
+MH00623,Sunrise Clinic,Private,Tertiary,General Medicine,441004,False,29
+MH00624,Metro Hospital,Public,Secondary,Pediatrics,411004,True,455
+MH00625,Arogya Health Institute,Public,Tertiary,Pediatrics,443003,True,173
+MH00626,LifeLine PHC,NGO,Tertiary,Oncology,400002,False,238
+MH00627,Seva Clinic,Private,Secondary,Oncology,441005,True,253
+MH00628,City Care Health Institute,Private,Secondary,Pediatrics,440002,True,400
+MH00629,LifeLine Medical Center,NGO,Primary,Oncology,431001,True,134
+MH00630,Seva PHC,Private,Secondary,Cardiology,422001,False,226
+MH00631,Jan Kalyan PHC,Public,Secondary,Cardiology,431001,False,96
+MH00632,Jan Kalyan Health Institute,Private,Tertiary,General Medicine,400002,True,112
+MH00633,Jan Kalyan Clinic,NGO,Primary,Cardiology,400002,True,454
+MH00634,Shree Hospital,Private,Tertiary,General Medicine,442005,True,179
+MH00635,Arogya Health Institute,Public,Primary,Oncology,400009,True,365
+MH00636,City Care Medical Center,NGO,Tertiary,Cardiology,400009,False,112
+MH00637,Shree Hospital,Private,Tertiary,General Medicine,441003,False,349
+MH00638,Jan Kalyan Hospital,Public,Secondary,General Medicine,443003,False,270
+MH00639,Seva PHC,Private,Tertiary,Cardiology,400006,False,297
+MH00640,City Care Hospital,Public,Tertiary,Pediatrics,440001,True,19
+MH00641,Jan Kalyan PHC,Private,Tertiary,Pediatrics,440002,True,330
+MH00642,Shree Medical Center,Public,Tertiary,General Medicine,442003,False,346
+MH00643,LifeLine Hospital,NGO,Secondary,General Medicine,422002,True,223
+MH00644,Arogya Health Institute,Public,Secondary,General Medicine,444005,True,115
+MH00645,LifeLine Health Institute,NGO,Tertiary,General Medicine,441005,True,230
+MH00646,LifeLine Health Institute,Public,Secondary,General Medicine,440003,True,104
+MH00647,Jan Kalyan Clinic,NGO,Primary,General Medicine,443004,False,236
+MH00648,Shree Clinic,Public,Primary,General Medicine,400001,False,320
+MH00649,Arogya Health Institute,Public,Primary,Cardiology,411002,False,78
+MH00650,Sunrise PHC,Public,Secondary,Cardiology,400005,True,26
+MH00651,Metro Hospital,Private,Secondary,General Medicine,400007,True,100
+MH00652,Sunrise Health Institute,Private,Tertiary,General Medicine,411005,False,217
+MH00653,City Care Health Institute,NGO,Secondary,General Medicine,443003,True,276
+MH00654,Seva Medical Center,Private,Primary,General Medicine,442003,False,386
+MH00655,City Care Health Institute,Private,Tertiary,General Medicine,441002,False,213
+MH00656,Shree PHC,Private,Primary,General Medicine,422002,True,247
+MH00657,Sunrise Hospital,NGO,Tertiary,General Medicine,422001,True,211
+MH00658,Metro PHC,Private,Primary,General Medicine,422001,True,461
+MH00659,Sunrise Hospital,Private,Secondary,Oncology,400006,True,56
+MH00660,Seva Medical Center,NGO,Secondary,Oncology,411003,True,203
+MH00661,Metro Hospital,Public,Secondary,Cardiology,400005,True,101
+MH00662,City Care Medical Center,Private,Secondary,General Medicine,443005,True,70
+MH00663,LifeLine Clinic,Public,Tertiary,General Medicine,441001,False,288
+MH00664,City Care Health Institute,Private,Primary,Pediatrics,440001,False,50
+MH00665,City Care Clinic,NGO,Secondary,General Medicine,440003,True,35
+MH00666,LifeLine Clinic,Public,Tertiary,General Medicine,400005,False,179
+MH00667,Seva Hospital,Public,Secondary,General Medicine,442001,True,243
+MH00668,Jan Kalyan Hospital,Public,Secondary,General Medicine,411003,False,441
+MH00669,Seva PHC,Private,Primary,Pediatrics,400009,False,278
+MH00670,Arogya Clinic,NGO,Primary,Oncology,431001,True,257
+MH00671,Shree Medical Center,NGO,Secondary,General Medicine,422001,False,484
+MH00672,LifeLine Health Institute,NGO,Secondary,Pediatrics,431001,True,462
+MH00673,Arogya PHC,Public,Primary,Oncology,411005,True,387
+MH00674,Arogya Health Institute,Private,Secondary,Oncology,411002,True,15
+MH00675,Arogya PHC,Private,Primary,Oncology,440002,True,68
+MH00676,Jan Kalyan PHC,Private,Tertiary,General Medicine,400001,True,179
+MH00677,Jan Kalyan Medical Center,Private,Primary,Cardiology,440001,False,466
+MH00678,Jan Kalyan Medical Center,Private,Tertiary,Pediatrics,440002,False,294
+MH00679,City Care Clinic,NGO,Tertiary,Cardiology,411002,True,153
+MH00680,City Care PHC,Private,Tertiary,Oncology,400006,False,105
+MH00681,Seva PHC,NGO,Secondary,General Medicine,442004,False,459
+MH00682,Arogya PHC,Private,Secondary,Cardiology,400010,False,411
+MH00683,City Care Clinic,Public,Secondary,General Medicine,440001,True,107
+MH00684,Jan Kalyan Medical Center,NGO,Tertiary,Cardiology,411001,True,430
+MH00685,LifeLine Clinic,NGO,Primary,Cardiology,440002,False,487
+MH00686,City Care Health Institute,Public,Secondary,Cardiology,400002,False,21
+MH00687,Shree Clinic,Private,Primary,Oncology,400009,False,353
+MH00688,Seva PHC,Public,Primary,General Medicine,400001,True,115
+MH00689,Jan Kalyan Health Institute,Private,Secondary,Oncology,400010,True,46
+MH00690,Shree Health Institute,Private,Tertiary,Cardiology,400005,True,64
+MH00691,Metro Hospital,Public,Secondary,General Medicine,422002,False,325
+MH00692,Jan Kalyan PHC,Private,Primary,Pediatrics,444003,False,300
+MH00693,LifeLine Hospital,NGO,Secondary,Oncology,400010,False,250
+MH00694,Arogya Clinic,Public,Tertiary,Pediatrics,411002,False,413
+MH00695,Jan Kalyan Medical Center,Private,Primary,Pediatrics,400004,False,443
+MH00696,LifeLine PHC,Private,Tertiary,Cardiology,440002,True,176
+MH00697,Seva PHC,NGO,Secondary,Cardiology,411004,True,290
+MH00698,LifeLine Medical Center,Private,Primary,Pediatrics,422001,False,300
+MH00699,Jan Kalyan Health Institute,NGO,Primary,Oncology,400003,False,68
+MH00700,Sunrise PHC,NGO,Primary,General Medicine,442001,False,45
+MH00701,Seva Health Institute,Private,Secondary,Cardiology,400002,True,464
+MH00702,City Care Clinic,NGO,Primary,Pediatrics,400010,False,110
+MH00703,Arogya PHC,Private,Tertiary,General Medicine,442005,False,377
+MH00704,Jan Kalyan Hospital,NGO,Primary,Pediatrics,440002,True,446
+MH00705,Shree Hospital,Private,Tertiary,General Medicine,441001,False,66
+MH00706,Shree Hospital,Public,Secondary,General Medicine,443003,False,217
+MH00707,Metro Medical Center,NGO,Primary,Cardiology,440001,False,441
+MH00708,Jan Kalyan Medical Center,Public,Secondary,Oncology,441005,True,341
+MH00709,City Care Clinic,NGO,Secondary,Cardiology,400005,False,450
+MH00710,Sunrise Health Institute,Private,Tertiary,Pediatrics,440002,False,206
+MH00711,Jan Kalyan Clinic,Public,Secondary,Pediatrics,422001,True,374
+MH00712,Shree Medical Center,NGO,Tertiary,Oncology,400002,False,67
+MH00713,Sunrise Hospital,Public,Tertiary,General Medicine,442004,True,277
+MH00714,Seva Clinic,Private,Tertiary,General Medicine,441003,False,323
+MH00715,City Care PHC,NGO,Primary,General Medicine,440002,False,225
+MH00716,Jan Kalyan PHC,Private,Primary,Oncology,422002,False,41
+MH00717,Sunrise Health Institute,Public,Tertiary,General Medicine,400010,True,156
+MH00718,Sunrise Hospital,Public,Tertiary,Pediatrics,400009,False,150
+MH00719,Shree Hospital,NGO,Primary,Oncology,422001,False,199
+MH00720,LifeLine PHC,NGO,Primary,General Medicine,440002,False,53
+MH00721,LifeLine Health Institute,Public,Secondary,General Medicine,443004,True,348
+MH00722,Sunrise Clinic,Public,Tertiary,Pediatrics,443002,False,396
+MH00723,Seva Hospital,Public,Secondary,Pediatrics,400010,True,204
+MH00724,Metro Medical Center,Private,Primary,Cardiology,411004,False,205
+MH00725,Jan Kalyan Health Institute,NGO,Primary,Oncology,440003,False,322
+MH00726,Shree PHC,Private,Secondary,General Medicine,442004,False,246
+MH00727,Arogya Health Institute,Public,Tertiary,Pediatrics,400006,True,354
+MH00728,City Care Hospital,Public,Secondary,Oncology,400004,False,122
+MH00729,Shree PHC,Public,Primary,Cardiology,400003,True,496
+MH00730,Seva Hospital,Public,Tertiary,Oncology,431001,True,468
+MH00731,Seva Clinic,Private,Secondary,Oncology,400003,False,403
+MH00732,Metro PHC,Private,Primary,General Medicine,442004,False,208
+MH00733,Jan Kalyan Hospital,Private,Secondary,Pediatrics,400003,True,322
+MH00734,Metro Clinic,NGO,Secondary,General Medicine,440003,True,324
+MH00735,Seva Medical Center,NGO,Secondary,Cardiology,400003,False,407
+MH00736,Sunrise Hospital,Private,Primary,General Medicine,400001,False,146
+MH00737,LifeLine PHC,Private,Tertiary,Pediatrics,440001,False,442
+MH00738,Seva Health Institute,Public,Primary,Cardiology,440001,False,180
+MH00739,Shree Medical Center,Public,Tertiary,General Medicine,441003,False,51
+MH00740,Sunrise PHC,NGO,Primary,General Medicine,400002,True,163
+MH00741,Metro Hospital,NGO,Tertiary,General Medicine,400003,False,386
+MH00742,Arogya Clinic,Public,Primary,Cardiology,422001,False,42
+MH00743,Shree Medical Center,NGO,Secondary,Cardiology,441001,True,182
+MH00744,City Care Medical Center,Public,Primary,General Medicine,444002,True,389
+MH00745,Arogya Hospital,Public,Tertiary,Cardiology,431001,True,134
+MH00746,LifeLine Hospital,Public,Tertiary,General Medicine,400010,True,243
+MH00747,LifeLine Health Institute,Public,Primary,General Medicine,422002,True,42
+MH00748,Arogya Medical Center,Private,Tertiary,Cardiology,411001,True,174
+MH00749,Arogya Hospital,NGO,Primary,Pediatrics,400004,False,96
+MH00750,Jan Kalyan Health Institute,Public,Secondary,Cardiology,422001,True,415
+MH00751,Metro Clinic,Public,Secondary,Cardiology,400001,True,371
+MH00752,Shree Medical Center,NGO,Secondary,Cardiology,400007,False,277
+MH00753,Sunrise Medical Center,Public,Primary,Oncology,400002,False,323
+MH00754,Seva PHC,Private,Secondary,Cardiology,400008,True,326
+MH00755,Jan Kalyan Health Institute,NGO,Primary,Oncology,431001,False,37
+MH00756,Arogya Hospital,Public,Tertiary,General Medicine,444001,True,353
+MH00757,City Care Hospital,NGO,Secondary,Pediatrics,411004,False,32
+MH00758,Seva Hospital,NGO,Primary,Pediatrics,400001,True,46
+MH00759,Arogya Medical Center,NGO,Tertiary,Oncology,400007,False,127
+MH00760,Seva PHC,Public,Primary,General Medicine,411004,False,466
+MH00761,Arogya Hospital,Private,Tertiary,Cardiology,411004,False,101
+MH00762,Metro PHC,Public,Secondary,General Medicine,443002,True,181
+MH00763,LifeLine Hospital,NGO,Tertiary,Cardiology,400005,False,244
+MH00764,Metro Clinic,Private,Primary,General Medicine,444005,True,305
+MH00765,Arogya Hospital,Private,Tertiary,Oncology,400007,False,152
+MH00766,City Care Medical Center,NGO,Primary,Oncology,411004,True,477
+MH00767,City Care Medical Center,Public,Primary,Cardiology,444002,False,255
+MH00768,Seva Medical Center,Private,Primary,Oncology,400001,False,496
+MH00769,Arogya Clinic,Private,Secondary,Cardiology,400003,False,92
+MH00770,Sunrise Health Institute,NGO,Tertiary,Pediatrics,411005,True,457
+MH00771,Metro Clinic,Private,Tertiary,Cardiology,431001,True,207
+MH00772,Jan Kalyan Health Institute,Public,Secondary,Oncology,400009,True,413
+MH00773,Seva Health Institute,Private,Tertiary,General Medicine,444002,False,464
+MH00774,City Care Hospital,Private,Secondary,Pediatrics,400002,True,341
+MH00775,Seva Health Institute,NGO,Primary,Cardiology,411001,True,342
+MH00776,Sunrise Health Institute,NGO,Primary,General Medicine,442003,False,267
+MH00777,Metro PHC,Public,Primary,Pediatrics,411005,True,250
+MH00778,Shree Medical Center,NGO,Secondary,General Medicine,441003,False,54
+MH00779,Seva Medical Center,Public,Secondary,Oncology,441003,False,67
+MH00780,LifeLine Medical Center,Public,Primary,Cardiology,431001,False,359
+MH00781,LifeLine Medical Center,Private,Secondary,Cardiology,431001,True,42
+MH00782,City Care Clinic,NGO,Tertiary,Pediatrics,422001,False,258
+MH00783,Sunrise Medical Center,Private,Tertiary,Cardiology,400010,False,126
+MH00784,Sunrise PHC,Private,Primary,Pediatrics,400010,True,326
+MH00785,LifeLine Health Institute,Private,Primary,General Medicine,441005,True,31
+MH00786,Jan Kalyan Health Institute,Public,Secondary,Cardiology,400006,True,350
+MH00787,Jan Kalyan PHC,Public,Secondary,Oncology,400006,True,481
+MH00788,City Care Medical Center,Private,Primary,General Medicine,443001,False,341
+MH00789,Shree Medical Center,Private,Tertiary,Oncology,422001,False,183
+MH00790,Seva Medical Center,Public,Primary,Pediatrics,400004,False,326
+MH00791,Arogya Medical Center,Private,Primary,Oncology,422002,True,410
+MH00792,Shree Clinic,Public,Primary,Oncology,411005,True,272
+MH00793,Metro Clinic,Private,Secondary,General Medicine,440002,False,213
+MH00794,LifeLine Medical Center,Private,Secondary,Pediatrics,400010,False,238
+MH00795,Seva Clinic,NGO,Secondary,General Medicine,443004,False,93
+MH00796,Metro Medical Center,Public,Tertiary,Cardiology,400005,False,454
+MH00797,Jan Kalyan Hospital,NGO,Secondary,Oncology,411004,False,222
+MH00798,LifeLine Health Institute,Private,Tertiary,Cardiology,400005,False,158
+MH00799,Sunrise Hospital,Private,Tertiary,Oncology,440003,True,23
+MH00800,City Care Clinic,Private,Secondary,Oncology,444001,False,223
+MH00801,LifeLine Medical Center,NGO,Tertiary,General Medicine,400004,False,44
+MH00802,Jan Kalyan Health Institute,Private,Tertiary,Oncology,400009,False,365
+MH00803,Seva PHC,NGO,Tertiary,Cardiology,400009,True,84
+MH00804,Jan Kalyan Medical Center,NGO,Primary,Pediatrics,400002,False,335
+MH00805,Jan Kalyan Hospital,Private,Secondary,Oncology,400003,True,401
+MH00806,Seva Health Institute,Public,Tertiary,General Medicine,411001,False,148
+MH00807,Jan Kalyan Hospital,NGO,Tertiary,Cardiology,400005,False,200
+MH00808,Sunrise Medical Center,Private,Primary,Oncology,400005,True,417
+MH00809,Seva Medical Center,Private,Primary,General Medicine,400005,False,188
+MH00810,Shree PHC,Public,Secondary,General Medicine,444005,False,98
+MH00811,Shree Hospital,NGO,Primary,Oncology,400005,False,74
+MH00812,Arogya Clinic,Public,Secondary,Cardiology,400004,False,397
+MH00813,Metro Hospital,Public,Primary,Oncology,440002,False,70
+MH00814,Shree Hospital,Public,Secondary,General Medicine,400004,True,310
+MH00815,Arogya Clinic,NGO,Secondary,General Medicine,400005,False,495
+MH00816,Jan Kalyan PHC,Public,Tertiary,General Medicine,444005,True,60
+MH00817,City Care Health Institute,Public,Tertiary,Cardiology,400010,True,381
+MH00818,Seva Clinic,NGO,Tertiary,Cardiology,422001,True,102
+MH00819,Jan Kalyan Medical Center,Private,Primary,Cardiology,411004,False,73
+MH00820,Sunrise Hospital,NGO,Primary,Oncology,411002,True,52
+MH00821,Jan Kalyan Medical Center,Public,Secondary,Oncology,422002,False,125
+MH00822,Metro PHC,Private,Primary,General Medicine,444001,False,101
+MH00823,City Care Medical Center,NGO,Primary,Oncology,440002,True,71
+MH00824,LifeLine Medical Center,Private,Tertiary,Oncology,400004,True,43
+MH00825,Jan Kalyan Clinic,Private,Primary,Cardiology,411003,False,381
+MH00826,Sunrise PHC,NGO,Tertiary,General Medicine,431001,False,253
+MH00827,Metro Medical Center,NGO,Secondary,Cardiology,411005,False,260
+MH00828,Sunrise Clinic,NGO,Primary,General Medicine,400002,False,357
+MH00829,City Care Clinic,Private,Tertiary,Pediatrics,400005,True,399
+MH00830,Seva Health Institute,Private,Secondary,Pediatrics,440001,False,287
+MH00831,Jan Kalyan Health Institute,NGO,Primary,General Medicine,441002,True,206
+MH00832,Sunrise PHC,Private,Secondary,Cardiology,400002,False,462
+MH00833,LifeLine Medical Center,Private,Primary,Pediatrics,411003,True,301
+MH00834,Sunrise Health Institute,NGO,Tertiary,Oncology,440001,True,269
+MH00835,City Care Medical Center,Private,Secondary,Oncology,411003,False,402
+MH00836,Shree PHC,Public,Primary,General Medicine,400005,False,424
+MH00837,City Care PHC,Private,Primary,Pediatrics,411002,True,348
+MH00838,Arogya Clinic,Public,Tertiary,General Medicine,400003,True,454
+MH00839,Shree Hospital,Private,Primary,Cardiology,411001,False,300
+MH00840,Metro PHC,Public,Tertiary,General Medicine,400001,False,302
+MH00841,Metro PHC,NGO,Primary,General Medicine,441004,True,182
+MH00842,Sunrise Health Institute,NGO,Secondary,Pediatrics,400010,False,113
+MH00843,Sunrise Hospital,NGO,Primary,Pediatrics,400002,False,421
+MH00844,Arogya Health Institute,NGO,Primary,Pediatrics,444004,False,149
+MH00845,Seva Health Institute,NGO,Secondary,General Medicine,411002,False,268
+MH00846,Shree Medical Center,NGO,Tertiary,Pediatrics,411004,False,353
+MH00847,LifeLine Hospital,NGO,Tertiary,Oncology,400006,True,348
+MH00848,Sunrise PHC,NGO,Tertiary,General Medicine,443004,True,277
+MH00849,Arogya PHC,Private,Primary,General Medicine,400010,False,173
+MH00850,Seva Clinic,Private,Secondary,General Medicine,442001,True,217
+MH00851,Arogya Hospital,Public,Primary,Pediatrics,400010,False,226
+MH00852,City Care Clinic,Public,Secondary,General Medicine,400009,False,347
+MH00853,LifeLine Hospital,NGO,Secondary,General Medicine,441002,True,170
+MH00854,Shree Hospital,Private,Secondary,Pediatrics,400003,True,130
+MH00855,Seva Health Institute,NGO,Tertiary,General Medicine,444002,False,264
+MH00856,Seva Clinic,NGO,Primary,General Medicine,443001,False,422
+MH00857,Arogya Medical Center,Public,Primary,General Medicine,400007,False,219
+MH00858,Shree Health Institute,Public,Secondary,Pediatrics,400004,False,253
+MH00859,Arogya PHC,Public,Secondary,General Medicine,411002,True,340
+MH00860,City Care Hospital,NGO,Tertiary,Pediatrics,440003,False,472
+MH00861,Seva Health Institute,Public,Secondary,General Medicine,411003,False,164
+MH00862,Seva Clinic,Private,Primary,General Medicine,442001,False,460
+MH00863,Metro Hospital,Private,Primary,General Medicine,444001,False,484
+MH00864,Jan Kalyan Medical Center,Public,Primary,Cardiology,440002,False,318
+MH00865,Jan Kalyan Medical Center,NGO,Primary,General Medicine,442001,True,11
+MH00866,Metro Clinic,NGO,Secondary,Cardiology,400003,True,274
+MH00867,LifeLine Health Institute,NGO,Secondary,General Medicine,443001,True,143
+MH00868,LifeLine Health Institute,Private,Secondary,Pediatrics,411004,False,458
+MH00869,Metro Health Institute,Public,Primary,General Medicine,444003,True,474
+MH00870,Seva Medical Center,Public,Secondary,Cardiology,442001,False,317
+MH00871,Shree Clinic,Public,Secondary,Cardiology,422001,False,405
+MH00872,Sunrise Medical Center,Public,Primary,General Medicine,442002,False,157
+MH00873,Sunrise Medical Center,Public,Secondary,General Medicine,444005,False,382
+MH00874,Arogya Medical Center,Public,Secondary,General Medicine,441001,False,130
+MH00875,Sunrise Clinic,Private,Tertiary,Cardiology,411005,False,78
+MH00876,Jan Kalyan Medical Center,NGO,Primary,General Medicine,443004,False,47
+MH00877,Seva Health Institute,Public,Primary,Pediatrics,400008,False,320
+MH00878,City Care Hospital,Private,Tertiary,General Medicine,400010,False,77
+MH00879,City Care Health Institute,Public,Secondary,General Medicine,440001,False,77
+MH00880,Seva PHC,NGO,Tertiary,Cardiology,400009,True,75
+MH00881,Sunrise PHC,NGO,Secondary,General Medicine,442005,False,323
+MH00882,Shree Health Institute,Private,Secondary,General Medicine,443001,False,401
+MH00883,LifeLine Health Institute,NGO,Tertiary,General Medicine,441002,True,127
+MH00884,LifeLine Hospital,Private,Secondary,Pediatrics,411005,False,30
+MH00885,Sunrise PHC,NGO,Tertiary,Cardiology,440001,True,73
+MH00886,Jan Kalyan Hospital,Public,Secondary,Oncology,400006,False,298
+MH00887,Arogya Health Institute,Public,Tertiary,General Medicine,442001,True,136
+MH00888,Sunrise Hospital,Private,Primary,Pediatrics,400004,True,438
+MH00889,Jan Kalyan Clinic,Public,Primary,Pediatrics,440001,False,314
+MH00890,City Care PHC,Public,Tertiary,Pediatrics,411005,True,118
+MH00891,City Care PHC,Private,Primary,General Medicine,444003,False,57
+MH00892,Metro PHC,Public,Primary,Pediatrics,443003,True,93
+MH00893,Metro Medical Center,Private,Tertiary,Oncology,441005,False,420
+MH00894,Metro PHC,NGO,Tertiary,General Medicine,400004,True,260
+MH00895,Sunrise Medical Center,Private,Secondary,Cardiology,411004,False,425
+MH00896,Jan Kalyan Health Institute,Public,Secondary,Cardiology,400003,False,247
+MH00897,Arogya Clinic,Private,Tertiary,Cardiology,440002,False,233
+MH00898,Seva Medical Center,Private,Primary,General Medicine,442005,False,161
+MH00899,City Care Health Institute,Public,Primary,Pediatrics,440002,True,247
+MH00900,Shree PHC,Private,Tertiary,Cardiology,440002,False,101
+MH00901,LifeLine Medical Center,Public,Primary,Pediatrics,400010,False,397
+MH00902,Sunrise Health Institute,Private,Secondary,General Medicine,442001,True,392
+MH00903,Shree Hospital,Private,Tertiary,Cardiology,411003,True,345
+MH00904,Sunrise Medical Center,NGO,Secondary,General Medicine,444005,False,326
+MH00905,Jan Kalyan Medical Center,Private,Primary,Cardiology,400001,True,366
+MH00906,Arogya Hospital,Public,Secondary,Cardiology,431001,True,54
+MH00907,Shree Medical Center,Public,Secondary,Cardiology,400004,True,388
+MH00908,Sunrise Medical Center,Private,Primary,General Medicine,444004,False,301
+MH00909,Metro Hospital,Private,Primary,General Medicine,411004,False,387
+MH00910,Shree Hospital,Private,Secondary,Oncology,422001,False,128
+MH00911,City Care Health Institute,Public,Secondary,Cardiology,440003,False,465
+MH00912,Sunrise Hospital,Private,Tertiary,General Medicine,443002,False,20
+MH00913,LifeLine PHC,NGO,Primary,Cardiology,411005,True,310
+MH00914,Jan Kalyan Health Institute,NGO,Tertiary,Oncology,400010,False,223
+MH00915,Jan Kalyan Medical Center,Public,Tertiary,Oncology,400003,True,98
+MH00916,Arogya Clinic,NGO,Secondary,General Medicine,411004,False,165
+MH00917,Arogya Clinic,NGO,Primary,General Medicine,443002,False,356
+MH00918,LifeLine Clinic,NGO,Primary,General Medicine,443001,True,71
+MH00919,Arogya Medical Center,Private,Secondary,General Medicine,441002,False,468
+MH00920,LifeLine Health Institute,NGO,Tertiary,General Medicine,400002,False,419
+MH00921,Sunrise Hospital,Public,Tertiary,General Medicine,400004,True,269
+MH00922,Seva Clinic,NGO,Primary,General Medicine,443002,False,372
+MH00923,Sunrise Health Institute,Private,Tertiary,General Medicine,441005,False,429
+MH00924,LifeLine Hospital,Public,Secondary,General Medicine,441001,False,184
+MH00925,Shree Health Institute,Public,Primary,Pediatrics,411004,True,87
+MH00926,Metro Clinic,Public,Secondary,General Medicine,411004,False,493
+MH00927,City Care Medical Center,Public,Primary,General Medicine,444002,True,183
+MH00928,Jan Kalyan Medical Center,Public,Secondary,Oncology,400002,True,472
+MH00929,City Care Health Institute,Private,Secondary,General Medicine,440003,False,475
+MH00930,Jan Kalyan Hospital,Private,Tertiary,Oncology,400005,False,339
+MH00931,Arogya Health Institute,NGO,Tertiary,General Medicine,411002,False,407
+MH00932,Arogya PHC,Public,Primary,Oncology,411003,True,276
+MH00933,Shree Clinic,Public,Tertiary,Pediatrics,440002,True,21
+MH00934,City Care Health Institute,NGO,Secondary,Oncology,400010,True,384
+MH00935,City Care PHC,Private,Tertiary,Cardiology,400004,True,239
+MH00936,Shree Health Institute,NGO,Primary,General Medicine,400008,True,189
+MH00937,Shree PHC,NGO,Tertiary,Oncology,400005,True,63
+MH00938,Jan Kalyan Health Institute,NGO,Primary,General Medicine,443002,True,374
+MH00939,Metro Medical Center,Public,Primary,Pediatrics,400005,False,49
+MH00940,Jan Kalyan Health Institute,Private,Tertiary,General Medicine,411003,False,335
+MH00941,Metro Medical Center,NGO,Secondary,General Medicine,443004,True,268
+MH00942,LifeLine Medical Center,NGO,Secondary,General Medicine,440002,True,365
+MH00943,Arogya Medical Center,Private,Primary,General Medicine,444003,True,318
+MH00944,Metro Hospital,Public,Secondary,Oncology,400002,True,200
+MH00945,Shree PHC,Private,Secondary,Cardiology,400005,False,34
+MH00946,Shree PHC,Public,Primary,Cardiology,444001,False,44
+MH00947,City Care Medical Center,Private,Tertiary,General Medicine,411005,False,253
+MH00948,LifeLine Clinic,NGO,Tertiary,Oncology,411005,True,453
+MH00949,Jan Kalyan Hospital,NGO,Tertiary,Cardiology,411003,False,183
+MH00950,City Care Medical Center,NGO,Secondary,Oncology,400006,False,297
+MH00951,Seva Health Institute,Public,Primary,General Medicine,444003,True,500
+MH00952,Arogya Medical Center,NGO,Primary,Cardiology,440003,True,150
+MH00953,Arogya Clinic,NGO,Tertiary,Oncology,440003,False,311
+MH00954,City Care Medical Center,Public,Secondary,Cardiology,411004,False,205
+MH00955,Shree Hospital,Public,Primary,Cardiology,400010,False,403
+MH00956,Seva Clinic,Private,Secondary,Oncology,400002,False,102
+MH00957,City Care Hospital,Private,Secondary,Pediatrics,400005,False,142
+MH00958,Metro Hospital,Public,Primary,Oncology,422002,False,270
+MH00959,Metro Hospital,Private,Primary,Pediatrics,440003,False,24
+MH00960,Metro Clinic,Public,Secondary,Oncology,422001,True,400
+MH00961,LifeLine PHC,NGO,Secondary,Oncology,431001,True,201
+MH00962,LifeLine Clinic,NGO,Secondary,General Medicine,444003,True,426
+MH00963,Sunrise Health Institute,Private,Tertiary,Pediatrics,441001,False,149
+MH00964,Shree Medical Center,Private,Tertiary,Pediatrics,440002,True,388
+MH00965,Seva PHC,Public,Secondary,Oncology,400005,False,459
+MH00966,Metro Clinic,NGO,Tertiary,General Medicine,443001,False,335
+MH00967,Shree Medical Center,Private,Primary,Pediatrics,411001,False,316
+MH00968,Jan Kalyan Hospital,NGO,Primary,Oncology,400001,True,471
+MH00969,City Care Clinic,Private,Tertiary,General Medicine,444001,True,413
+MH00970,Seva Health Institute,Public,Tertiary,Pediatrics,400004,False,433
+MH00971,Jan Kalyan Medical Center,Public,Tertiary,General Medicine,441004,True,237
+MH00972,City Care Clinic,NGO,Primary,General Medicine,443002,False,423
+MH00973,Arogya Clinic,Private,Secondary,General Medicine,440001,True,13
+MH00974,Arogya Medical Center,Public,Secondary,Cardiology,440001,True,347
+MH00975,LifeLine Hospital,NGO,Primary,General Medicine,441005,True,461
+MH00976,Shree Clinic,NGO,Primary,General Medicine,444003,False,11
+MH00977,Metro Hospital,Private,Secondary,General Medicine,443004,False,263
+MH00978,Jan Kalyan Health Institute,Public,Tertiary,General Medicine,400009,False,171
+MH00979,City Care Medical Center,Public,Secondary,General Medicine,422001,True,363
+MH00980,Metro Hospital,Public,Primary,Cardiology,400010,True,24
+MH00981,Sunrise Medical Center,Public,Tertiary,General Medicine,443001,True,65
+MH00982,Sunrise Clinic,Private,Primary,General Medicine,444002,True,407
+MH00983,Sunrise Hospital,NGO,Secondary,General Medicine,400003,True,203
+MH00984,Jan Kalyan Hospital,Public,Primary,Pediatrics,443005,False,43
+MH00985,Seva Hospital,NGO,Primary,Pediatrics,411003,False,129
+MH00986,City Care Medical Center,Private,Secondary,General Medicine,444005,False,343
+MH00987,City Care Medical Center,NGO,Secondary,Cardiology,400004,True,313
+MH00988,Arogya Health Institute,Public,Tertiary,Pediatrics,411002,False,105
+MH00989,Arogya Clinic,Public,Primary,Pediatrics,422001,False,169
+MH00990,LifeLine Clinic,Private,Secondary,Pediatrics,400010,True,275
+MH00991,LifeLine Hospital,Public,Tertiary,General Medicine,444003,False,186
+MH00992,Arogya Clinic,NGO,Primary,General Medicine,443001,False,365
+MH00993,Sunrise Health Institute,NGO,Secondary,General Medicine,444004,False,224
+MH00994,Jan Kalyan Clinic,Public,Secondary,General Medicine,441002,True,337
+MH00995,Arogya Clinic,Private,Tertiary,Oncology,440001,False,423
+MH00996,Metro Clinic,Private,Primary,General Medicine,441001,True,193
+MH00997,City Care Health Institute,Public,Primary,Oncology,400007,False,32
+MH00998,City Care Clinic,Public,Secondary,Oncology,400009,False,443
+MH00999,Arogya Clinic,Public,Primary,General Medicine,400009,True,435
+MH01000,LifeLine Medical Center,NGO,Primary,Pediatrics,400007,True,199
